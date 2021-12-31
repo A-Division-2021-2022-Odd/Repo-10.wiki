@@ -11,21 +11,21 @@
 ## TABULAR COLUMN
 |SL.NO|COMPONENT LIST|WORKING PRINCIPLE|
 |-----|--------------|-----------------|
-|01|CONVEYOR BELT|A Conveyor belt is the carrying medium of a belt conveyor system. A Belt conveyor  system  is one of many types of conveyor systems . A belt conveyor  consists of two or more pulleys, with a closed loop of carrying medium-conveyor belt-that rotates
-|02|DC MOTOR|
-|03|PNEUMATIC ACTUATOR|
-|04|PNEUMATIC PIPES|
-|05|PNEUMATIC FITTINGS|
-|07|AB PLC|
-|06|PNEUMATIC VALVES|
-|08|COLOR SENSOR|
-|09|BRACKETS AND MOUNTS|
-|10|SUPPORTING FRMAE|
-|11|JOINTS AND FIXTURES|
-|12|COUPLINGS|
-|13|SCREW AND BOLTS|
-|14|PLC PROGRAMING|
-|15|LADDER LOGIC|
+|01|CONVEYOR BELT|A Conveyor belt is the carrying medium of a belt conveyor system. A Belt conveyor  system  is one of many types of conveyor systems . A belt conveyor  consists of two or more pulleys, with a closed loop of carrying medium-conveyor belt-that rotates about them.
+|02|DC MOTOR| The DC motor is the motor which converts the direct current into the mechanical work .A DC motor is an electrical machine which converts electrical  energy into mechanical energy. The basic working principle of the DC motor is that whenever a current carrying conductor places in the magnetic field , it experiences a mechanical forces.    
+|03|PNEUMATIC ACTUATOR| Pneumatic actuators generate operating energy through the efficient use of compressed air .The instrument air builds up forces or pressure which applies against the diaphragm or piston. This then moves the valve stem and the result in mechanical motion. 
+|04|PNEUMATIC PIPES| Pneumatic pipes are systems that propel cylindrical container through networks of tubes by compressed air  or by partial vacuum. They are used for transporting solid objects, as opposed to conventional pipelines ,which transport fluids. 
+|05|PNEUMATIC FITTINGS| Pneumatic fittings are parts used to connect sections of pipes ,tubes and hose in pneumatic systems .Compared to hydraulic fittings , pneumatic fitting are typically characterized by tighter seals and lower pressure requirements. 
+|07|AB PLC| PLC reads all field input devices via the input interfaces, execute the user program stored in application memory ,then, based on whatever control scheme has been programmed by the user , turn the field output devices on or off, or perform whatever control is necessary for the process application.
+|06|PNEUMATIC VALVES| Pneumatic valves are controlled by magnetic fields on coils and solenoid . Their working principle is quite simple . Current from an external electrical source is supplied to the coils . Interaction between the magnetic field in the coils and in solenoid makes the valve stem move.
+|08|COLOR SENSOR| A color sensor is a type of photoelectric sensor which emits lights from transmitter, and then detects the lights reflected back from the detection object with a receiver.  
+|09|BRACKETS AND MOUNTS| In mechanical engineering a bracket is any intermediate component for fixing one part to another , usually larger, part .  
+|10|SUPPORTING FRMAE| A frame is often a structural system that supports other components of a physical construction and steel frame that limits the constructions extent.
+|11|JOINTS AND FIXTURES| A joint is a section of a machine which is used to connect one or more mechanical parts to another . Mechanical joints may be temporary or permanent , most types are designed to be disassembled . Most mechanical joints are designed to allow relative movement of these mechanical parts of the machine in one degree of  freedom , and restrict movement in one or more others.  
+|12|COUPLINGS| The fluid coupling consists of a pump impeller  and the runner . Both impellers are housed in the same casing . The pump impeller pushes the fluids inside the casing towards the runner, which causes the output shaft to rotate.  
+|13|SCREW AND BOLTS| A screw is a mechanism that converts rotational motion to linear motion , and a torque to a linear force . It is one of the six classical simple machine.
+|14|PLC PROGRAMING| There are four basic steps in the operation of all PLC's; input scan, program scan, output scan , and housekeeping .These steps continually take place in a repeating loop. Energizes or de-energize all output devices that are connected to the PLC.
+|15|LADDER LOGIC| Ladder logic was originally a written method to document the design and construction of relay racks as used in manufacturing and process control . Each device in the relay  rack would be represented by a symbol on the ladder diagram with connections between those devices shown 
 
 ![fig 1.PLC BASED PRODUCT SORTING BOT](https://nevonprojects.com/wp-content/uploads/2018/06/PLC-based-product-sorting-machine.jpg)
                                           fig 1. PLC based product sorting bot
