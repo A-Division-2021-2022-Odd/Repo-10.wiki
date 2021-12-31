@@ -9,15 +9,15 @@
 ## INTRODUCTION
  Sorting systems are used to bridge between production and packing machinery. sorting system are used to sort items based on various criteria so that they can be packaged according. manual sorting is a time and effort intensive process. Automatic sorting system allow sort fast and efficient sorting of product to demonstrate the sorting system we develop a PLC based sorting system project that uses pistons with color sensing system powered by PLC controlled to achieve this functionality. 
 ## TABULAR COLUMN
-|SL.NO|COMPONENT LIST|WORKING PRINCIPLE|COST|
-|-----|--------------|-----------------|----|
+|SL.NO|COMPONENT LIST|
+|-----|--------------|
 |01|CONVEYOR BELT|
 |02|DC MOTOR|
 |03|PNEUMATIC ACTUATOR|
 |04|PNEUMATIC PIPES|
 |05|PNEUMATIC FITTINGS|
-|06|PNEUMATIC VALVES|
 |07|AB PLC|
+|06|PNEUMATIC VALVES|
 |08|COLOR SENSOR|
 |09|BRACKETS AND MOUNTS|
 |10|SUPPORTING FRMAE|
@@ -31,7 +31,6 @@
                                           fig 1. PLC based product sorting bot
 ![diagram](https://nevonprojects.com/wp-content/uploads/2018/08/PLC-Based-Height-wise-Product-Sorting-Machine.jpg)   
                                           fig 2. DAIGRAM
-## COURTESY:
-(Youtube channel-NEVON PROJECTS)
-## LINKS
-  [https://youtu.be/-SVn6lxjBEo](VIDEO LINK)
+
+1) ###PNEUMATIC ACTUATOR
+![02](https://5.imimg.com/data5/ZU/BX/YW/SELLER-39709229/pneumatic-actuator-500x500.jpg)
