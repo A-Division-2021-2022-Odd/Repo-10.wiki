@@ -32,5 +32,43 @@
 ![diagram](https://nevonprojects.com/wp-content/uploads/2018/08/PLC-Based-Height-wise-Product-Sorting-Machine.jpg)   
                                           fig 2. DAIGRAM
 
-1) ###PNEUMATIC ACTUATOR
-![02](https://5.imimg.com/data5/ZU/BX/YW/SELLER-39709229/pneumatic-actuator-500x500.jpg)
+1) ### PNEUMATIC ACTUATOR
+
+![01](https://5.imimg.com/data5/ZU/BX/YW/SELLER-39709229/pneumatic-actuator-500x500.jpg)
+
+
+2) ### CONVEYOR BELT
+ ![02](https://www.beidoou.com/wp-content/uploads/2020/03/conveyor-types-1200x675.jpg)
+
+3) ### DC MOTOR
+![03](https://cdn11.bigcommerce.com/s-ufhcuzfxw9/images/stencil/1280x1280/products/13582/12894/EL-MOTOR__36245.1573683368.jpg?c=2)
+
+4) ### PNEMATIC PIPES 
+![04](https://5.imimg.com/data5/CW/NK/YO/ANDROID-1959978/product-jpeg-500x500.jpg)
+
+5) ### PNEMATIC FITTINGS
+![05](https://www.xpneumatic.com/wp-content/uploads/2016/06/pneumatic-fittings3.jpg)
+
+6) ### AB PLC
+![06](https://instrumentationtools.com/wp-content/uploads/2020/07/Types-of-Allen-Bradley-PLC.png)
+
+7) ### PNEUMATIC VALVES
+![07](https://5.imimg.com/data5/CH/RN/MY-26355093/manifold-pneumatic-valve-500x500.jpg)
+
+8) ### COLOUR SENSOR
+![08](https://cdn-reichelt.de/bilder/web/xxl_ws/A300/SEN-COLOR_01.png)
+
+9) ### BRACKETS AND MOUNTS
+![09](https://img3.exportersindia.com/product_images/bc-full/dir_180/5382328/mounting-bracket-1512381682-3495319.jpeg)
+
+10) ### SUPPORTING FRAME
+![10](https://coimages.sciencemuseumgroup.org.uk/images/353/289/medium_SMG00178411.jpg)
+
+11) ### JOINTS AND FIXTURES
+![11](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUbQ5cJ4xPNAjw38h85s4WeVRG3C7zdXaKdQtRK2yhNVfJvJv7_E0U712YopNBwBuvCdw&usqp=CAU)
+
+12) ### COUPLINGS
+![12](https://www.ktr.com/fileadmin/_processed_/3/8/csm_families_rotex_header_be732fe6e8.jpg)
+
+13) ### SCREW AND BOLTS
+![13](https://www.3erp.com/wp-content/uploads/2021/07/1_wIt5Mo7L9o3RLur4P6Ujuw.jpeg)
