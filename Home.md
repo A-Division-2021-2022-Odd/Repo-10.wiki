@@ -9,9 +9,9 @@
 ## INTRODUCTION
  Sorting systems are used to bridge between production and packing machinery. sorting system are used to sort items based on various criteria so that they can be packaged according. manual sorting is a time and effort intensive process. Automatic sorting system allow sort fast and efficient sorting of product to demonstrate the sorting system we develop a PLC based sorting system project that uses pistons with color sensing system powered by PLC controlled to achieve this functionality. 
 ## TABULAR COLUMN
-|SL.NO|COMPONENT LIST|
-|-----|--------------|
-|01|CONVEYOR BELT|
+|SL.NO|COMPONENT LIST|WORKING PRINCIPLE|
+|-----|--------------|-----------------|
+|01|CONVEYOR BELT|A Conveyor belt is the carrying medium of a belt conveyor system. A Belt conveyor  system  is one of many types of conveyor systems . A belt conveyor  consists of two or more pulleys, with a closed loop of carrying medium-conveyor belt-that rotates
 |02|DC MOTOR|
 |03|PNEUMATIC ACTUATOR|
 |04|PNEUMATIC PIPES|
