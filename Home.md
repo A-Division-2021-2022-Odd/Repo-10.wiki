@@ -69,6 +69,30 @@
 
 12) ### COUPLINGS
 ![12](https://www.ktr.com/fileadmin/_processed_/3/8/csm_families_rotex_header_be732fe6e8.jpg)
-
 13) ### SCREW AND BOLTS
 ![13](https://www.3erp.com/wp-content/uploads/2021/07/1_wIt5Mo7L9o3RLur4P6Ujuw.jpeg)
+
+# PERTINENT INFORMATION GATHERING 
+## INTRODUCTION
+   Colour sorters are machines that are used in the food, diamond and mining , agricultural , and recycling industries. Moreover human intervention is not needed. It is Economical. Colour  sorting has became necessary in the food and agricultural based industries at present days because to ensure the best purity of bulk product.
+## TABULAR COLUMN 
+|SL.NO|NAME OF COMPONENT|WORKING PRINCIPLE|
+|-----|-----------------|-----------------|
+|01|ARDUINO NANO| The Arduino Nano is small source microcontroller board based on the ATmega 328P. It is more or less the same functionality of the Arduino duemilanove , but a DC power jack ,and works with a mini-B USB cable instead of a standard  one.
+|02|SERVO MOTORS| A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position , velocity and acceleration . It consists of a suitable motor coupled to a sensor for position feedback .
+|03|ICD Display| ICD Microprocessor based display unit which displays value of voltage , current ,frequency, temperature , pressure, flow and etc,. Our display unit can be assembled from the range of 2 inch display to 12 inch size.  
+ 
+ By the use of this colour sorting machine we can save the huge amount of time in the industry. It is economical. But in 1970's the colour  sorting machines were truly promoted by japan sand south korea and they were successful in commercializing and then it was introduced in china as it is a large agricultural country.   
+
+1) ##  ARDUINO NANO
+![01](https://5.imimg.com/data5/HF/CD/MY-15142712/arduino-nano-500x500.jpg) 
+
+2) ##  SERVO MOTOR
+![02](https://www.distrelec.biz/Web/WebShopImages/landscape_large/ot/or/Omron_G-Series_servo_motor.jpg)
+
+3) ## ICD DISPLAY
+![03](https://p.globalsources.com/IMAGES/PDT/BIG/331/B1186716331.jpg)
+
+ They detect the colours and seperate the items based on the colours when the item's passes before them using the sensor's . The colour sorting machine can be traced back to 1930. At that timed, the American 'SEM COMPANY' and the British 'SORTEX COMPANY' Developed a rice colour sorting machine ,but it was not promoted because the effect of colour sorting was limited on the other hand production costs were high and the factory was not having purchasing power  .
+
+
