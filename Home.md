@@ -1,18 +1,88 @@
 |SL.NO|STUDENT NAME|STUDENT USN|ROLL NO.|E-MAIL|CONTACT NO.|
 |-----|------------|-----------|--------|------|-----------|
 |01|VIDYA L NAIKAR|01FE21BAR008|168|01fe21bar008@kletech.ac.in|7892177189|
-|02|VRUSHABRAJ KALYANKAR|01FE21BME014|139|01fe21bme014@kletech.ac.in|7899424187|
+|02|VRUSHABRAJ KALYANKAR|01FE21BME014|139|01fe21bme014@kletech.ac.in|7899424187|## 
 |03|VARAD V NAIK|01FE21BCV014|113|01fe21bcv014@kletech.ac.in|9591995276|
 |04|AAKASH BANDI|01FE21BME023|148|01fe21bme023@kletech.ac.in|9535055883|
 
 # PERTINENT INFORMATION GATHERING
 ## INTRODUCTION
- Sorting systems are used to bridge between production and packing machinery. sorting system are used to sort items based on various criteria so that they can be packaged according. manual sorting is a time and effort intensive process. Automatic sorting system allow sort fast and efficient sorting of product to demonstrate of a suitable motor coupled to a sensor for position feedback .
-|03|ICD Display| ICD Microprocessor based display unit which displays value of voltage , current ,frequency, temperature , pressure, flow and etc,. Our display unit can be assembled from the range of 2 inch display to 12 inch size.  
+ Sorting systems are used to bridge between production and packing machinery. sorting system are used to sort items based on various criteria so that they can be packaged according. manual sorting is a time and effort intensive process. Automatic sorting system allow sort fast and efficient sorting of products. To demonstrate the sorting system we develop a PLC based sorting system project that uses pistons with color sensing system powered by PLC control to achieve this functionality.
+## 
+![01](https://i.ytimg.com/vi/-SVn6lxjBEo/maxresdefault.jpg) 
+         
+           Fig.1 plc based product sorting machine
 
- ![00](https://d3i71xaburhd42.cloudfront.net/04f7b7acaa0028c68c9f4114837215f8c37f04ad/2-Figure1-1.png)
- 
- By the use of this colour sorting machine we can save the huge amount of time in the industry. It is economical. But in 1970's the colour  sorting machines were truly promoted by japan sand south korea and they were successful in commercializing and then it was introduced in china as it is a large agricultural country.   
+![02](https://nevonprojects.com/wp-content/uploads/2018/08/PLC-Based-Height-wise-Product-Sorting-Machine.jpg)
+
+          FIG.2. DIAGRAM
+
+##  COMPONENTS
+|SL.NO|NAME OF COMPONENTS|WORKING PRINCIPLE|
+|-----|------------------|-----------------|
+|01|CONVEYOR BELT| A conveyor belt is the carrying medium of a belt conveyor system. A belt conveyor system is one of the many types of conveyor systems. A conveyor belt consist of two or more pulleys, with a closed loop carrying medium- the conveyor belt-that- rotates about them.
+|02|DC MOTOR| An electric motor  is an electrical machine that converts electrical energy into mechanical energy. Most electric motors operate through the interaction between the motor's magnetic field and electric current  in a wire winding to generate force in the form of torque applied on the motors shaft.
+|03|PNEUMATIC ACTUATOR| A Pneumatic actuator control valve actuator converts energy into mechanical motion. The motion can be rotary or linear, depending on the type of motion.
+|04|PNEUMATIC PIPES| Pneumatic pipes are systems that propel cylindrical containers through networks of tubes by  compressed air or partial vacuum. They are used for transporting solid objects , as opposed to conventional pipelines , which transport fluids.
+|05|PNEUMATIC VALVES| Pneumatic valves are one of an array of components responsible for controlling the pressure, rate and amount of air as it moves through a pneumatic system.
+|06|PNEUMATC FITTINGS| Pneumatic fittings provide the essential links between tubes, hoses and other components in a pneumatic way. In addition to connecting pneumatic components  and stopping the flow of unused ports, miniature fitting are also used to control air flow pressure and directional flow.
+|07|Color sensor| A color sensor is  a type of photoelectric sensor which emits light from transmitter and then detect## s the light reflected back from the detection object with a receiver.
+|08|BRACKETS AND MOUNTS| In mechanical engineering a bracket is any intermediate component for fixing one part to another, usually larger part.
+|09|SUPPORTING FRAME| A frame is often a structural systems that supports other components of a physical construction and steal frame that limits the construction's extent.
+|10|JOINTS AND FIXTURE| A  mechanical joints is a section of a machine which is used to connect one o more mechanical part to another . Mechanical joints may be temporary or permanent , most types are designed to be disassembled.
+|11|COUPLING| A coupling is a device used to connect two shafts together at their end for the purpose of transmitting power. The primary purpose of coupling is to join two pieces of rotating equipment while permitting some degree of misalignment or end movement or both.
+|12|LADDDER LOGIC| Ladder logic has contacts that makes or break circuits to control coils . Each coil or contact corresponds to the status of a single bit in the programmable controller's memory.
+|13|PLC PROGRAMMING| PLC is a special computer device used in industrial control systems. due to its robust construction , exceptional functional features like sequential  control , counters and timers , ease of programming , reliable controlling capabilities  and ease of hardware usage -this PLC is used as more than a special purpose digital computers in industries as well as in other control system areas.
+
+1) ##  CONVEYOR BELT
+![02](https://www.beidoou.com/wp-content/uploads/2020/03/conveyor-types-1200x675.jpg) 
+
+2) ##  PNEUMATIC ACTUATOR
+![03](https://5.imimg.com/data5/ZU/BX/YW/SELLER-39709229/pneumatic-actuator-500x500.jpg)
+
+3) ##  PNEUMATIC PIPES
+![04](https://4.imimg.com/data4/BP/OF/MY-4021719/pneumatic-pipes-500x500.jpg)
+
+4) ##  PNEUMATIC VALVE
+![05](https://www.danfoss.com/media/7582/pneumatic-valves-danfoss.jpg)
+
+5) ##  PNEUMATIC FITTING
+![06](https://5.imimg.com/data5/SD/WB/YF/SELLER-37151322/pneumatic-fittings-500x500.jpg)
+
+
+6) ##  DC MOTOR
+![07](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJXklH7FBAUl42BpVQXZzxuX9RCzxb9RVUkQ&usqp=CAU)
+
+
+7) ##  COLOR SENSOR
+![08](https://cdn.shopify.com/s/files/1/0069/6513/3376/products/Integrated-Circuits-GY-8511-ML8511-UVB-UV-Rays-Sensor-Breakout-Test-Module-Detector-Analog-Output-GY_1_ed3d6dc5-c83a-490e-9a43-496046442f67.jpg?v=1557460640)
+
+
+8) ##  BRACKETS AND MOUNTS
+![09](https://www.rockfordsystems.com/wp-content/uploads/2015/08/mounting-brackets-500.png)
+
+
+9) ##  SUPPORTING FRAMES
+![10](https://lh3.googleusercontent.com/proxy/soc5z7LsXymyt5owDYzpcdwLORvmu4N-qeH8qvg-C5c9yz8mDJGMQnDHMPeBUEpsq3whlFDSXCII7p5MiAhNbeprEkrO0MKePHkGm1AG0U9qBYnCfxgmfQv8P7GL0No1chKUDRET1VQoC7_F5sZgsJfMnOysUxJ31ocaln1vzVOMXYXG2qOERUpwXP6Y04KwWCXHKuIrxqBKGtd_sR2CK-jRTGOEQd9hMO1eZA)
+
+
+10) ## JOINTS AND FIXTURE
+![11](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTerDds8HcS8FwUKRnAxE2HkXg7stoNcc3d-w&usqp=CAU)
+
+
+11) ## COUPLINGS
+![12](https://lovejoy-inc.com/wp-content/uploads/2017/09/curved-jaw-group.jpg)
+
+
+12) ## PLC PROGRAMMING
+![13](https://www.innovativeautomation.com/wp-content/uploads/2016/08/PLC-Programming-in-Machine-Build.png)
+
+# ADVANTAGES 
+* Using automated sorting machine, which reduces a lot of labor cost for companies to manage and store goods by automated sorting
+* Secured logistical sorter ,we produce the auto sorting system that has goods sorting secured and correct
+* The high sorting efficiency is the biggest advantage of this application of such systems . It plays a important role in storage and retrieval works, making sorting work efficient and warehousing further improved.
+
+By the use of this color sorting machine we can save the huge amount of time in the industry. It is economical. But in 1970's the color  sorting machines were truly promoted by japan sand south Korea and they were successful in commercializing and then it was introduced in china as it is a large agricultural country.   
 
 1) ##  ARDUINO NANO
 ![01](https://5.imimg.com/data5/HF/CD/MY-15142712/arduino-nano-500x500.jpg) 
@@ -23,7 +93,7 @@
 3) ## ICD DISPLAY
 ![03](https://p.globalsources.com/IMAGES/PDT/BIG/331/B1186716331.jpg)
 
- They detect the colours and seperate the items based on the colours when the item's passes before them using the sensor's . The colour sorting machine can be traced back to 1930. At that timed, the American 'SEM COMPANY' and the British 'SORTEX COMPANY' Developed a rice colour sorting machine ,but it was not promoted because the effect of colour sorting was limited on the other hand production costs were high and the factory was not having purchasing power.  
+ They detect the colors and seperate the items based on the colors when the item's passes before them using the sensor's . The color sorting machine can be traced back to 1930. At that timed, the American 'SEM COMPANY' and the British 'SORTEX COMPANY' Developed a rice color sorting machine ,but it was not promoted because the effect of color sorting was limited on the other hand production costs were high and the factory was not having purchasing power.  
 
 
 
