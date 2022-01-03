@@ -11,7 +11,7 @@
 ## 
 ![01](https://i.ytimg.com/vi/-SVn6lxjBEo/maxresdefault.jpg) 
          
-           Fig.1 plc based product sorting machine
+           Fig.1 PLC based product sorting machine
 
 ![02](https://nevonprojects.com/wp-content/uploads/2018/08/PLC-Based-Height-wise-Product-Sorting-Machine.jpg)
 
@@ -86,9 +86,10 @@
 
 It works on the principle of detection of material type initially then identifies the size of material to push it to its destination by using sensor technology. The system consists of a conveyor belt to carry products from one end to collection baskets. It consists a color sensor to sense the type of products using color sense , the system now utilizes 3 pistons with piping and control valves to control their operations. The system is powered  by a PLC  to control the sorting system. 3 collection baskets are used to collect samples sorted by the pistons mounted parallel to each one . The  PLC coordinates with sensors and pistons valves in order to achieve the desired functionality and demonstrate the fully automated product sorting system.
 
-
-
-
+# PERTINENT INFORMATION GATHERING
+## NEED STATEMENT
+### INTRODUCTION 
+ 
 
 By the use of this color sorting machine we can save the huge amount of time in the industry. It is economical. But in 1970's the color  sorting machines were truly promoted by japan sand south Korea and they were successful in commercializing and then it was introduced in china as it is a large agricultural country.   
 
