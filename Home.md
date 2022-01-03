@@ -82,6 +82,8 @@
 * Secured logistical sorter ,we produce the auto sorting system that has goods sorting secured and correct
 * The high sorting efficiency is the biggest advantage of this application of such systems . It plays a important role in storage and retrieval works, making sorting work efficient and warehousing further improved.
 
+## WORKING PRINCIPLE
+
 It works on the principle of detection of material type initially then identifies the size of material to push it to its destination by using sensor technology. The system consists of a conveyor belt to carry products from one end to collection baskets. It consists a color sensor to sense the type of products using color sense , the system now utilizes 3 pistons with piping and control valves to control their operations. The system is powered  by a PLC  to control the sorting system. 3 collection baskets are used to collect samples sorted by the pistons mounted parallel to each one . The  PLC coordinates with sensors and pistons valves in order to achieve the desired functionality and demonstrate the fully automated product sorting system.
 
 
