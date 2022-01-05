@@ -59,7 +59,9 @@
 
 
 8) ##  BRACKETS AND MOUNTS
-![09](https://www.rockfordsystems.com/wp-content/uploads/2015/08/mounting-brackets-500.png
+![09](https://www.rockfordsystems.com/wp-content/uploads/2015/08/mounting-brackets-500.png)
+
+
 
 
 09) ## JOINTS AND FIXTURE
