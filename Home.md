@@ -89,9 +89,14 @@ It works on the principle of detection of material type initially then identifie
 # PERTINENT INFORMATION GATHERING
 ## NEED STATEMENT
 ### INTRODUCTION 
- 
-
-By the use of this color sorting machine we can save the huge amount of time in the industry. It is economical. But in 1970's the color  sorting machines were truly promoted by japan sand south Korea and they were successful in commercializing and then it was introduced in china as it is a large agricultural country.   
+ By the use of this color sorting machine we can save the huge amount of time in the industry. It is economical. But in 1970's the color  sorting machines were truly promoted by japan sand south Korea and they were successful in commercializing and then it was introduced in china as it is a large agricultural country.
+   
+![01](https://i.ytimg.com/vi/g3i51hdfLaw/maxresdefault.jpg)   
+|SL.NO|NAME OF THE COMPONENT|WORKING PRINCIPLE|
+|-----|---------------------|-----------------|
+|01|ARDUINO NANO| Arduino Nano is a small , complete, and breadboard-friendly board based on the ATmega328. It has more  or less the same functionality of the Arduino Duemilanove, but in a different package.|
+|02|servo motor| A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position , velocity and acceleration. It consist of a suitable motor coupled to a sensor for position feedback . |
+|03|ICD Display| ICD Display unit which displays value of voltage , current, frequency ,temperature, pressure, flow and etc. Our display unit can be assembled from the range of 2 inch  display to 12 inch size.|
 
 1) ##  ARDUINO NANO
 ![01](https://5.imimg.com/data5/HF/CD/MY-15142712/arduino-nano-500x500.jpg) 
@@ -104,6 +109,40 @@ By the use of this color sorting machine we can save the huge amount of time in 
 
  They detect the colors and seperate the items based on the colors when the item's passes before them using the sensor's . The color sorting machine can be traced back to 1930. At that timed, the American 'SEM COMPANY' and the British 'SORTEX COMPANY' Developed a rice color sorting machine ,but it was not promoted because the effect of color sorting was limited on the other hand production costs were high and the factory was not having purchasing power.  
 
+## ADVANTAGES
+* It helps in sorting of object based on three color approach. It also helps in counting of objects.
+* Automated system can be built using color sensors which help in completion of work in less time .Moreover human intervention is not needed.
+* Powerful and large memory color sensor ICs are available at low cost. This has driven its use in many applications.
+* With the advancement of technology and memory loaded with color intensity data , color sensor controller can store and and can make color matching decisions on unlimited number of colors virtually.
+* It is easy to change or modify manufacturing setups without even reprogramming the sensor device. This is beneficial in low volume manufacturing applications having frequent color variations. 
+
+# PERTINENT INFORMATION GATHERING
+## NEED STATEMENT
+### INTRODUCTION
+ Rapid increase in volume and type of solid and hazardous waste due to continuous economic growth, urbanization and industrialization , is becoming a burgeoning problem for  national and local governments to ensure effective and sustainable management of waste. It is estimated that in 2006 the total amount of municipal solid waste generated globally reached 2.02 billion tones.
+
+![01](https://wasterecyclingplant.com/wp-content/uploads/2019/05/Automatic-Waste-Segregation-Machine.jpg)
+
+  fig.1 automated waste segregator
+
+
+![02](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS_PEtxdTKt_EkKLMTizmLlwZBZLjmtK6TmM9OT2JrpQmQwDAo_0DtFzRnJWhlPJIZ-qg&usqp=CAU)
+
+fig.2 diagram
+
+
+|SL.NO|NAME OF THE COMPONENTS|WORKING PRINCIPLE|
+|-----|----------------------|-----------------|
+|01|BENDING ROLLERS|
+|02|SPINDLE WHEEL|
+|03|CHAIN SPROCKETS|
+|04|BEARINGS|
+|05|HOUSING|
+|06|SCREW|
+|07|MOVING ROLLER|
+|08|SUPPORTING FRAME|
+|09|MOUNTS|
+|10|JOINTS AND SCREWS|
 
 
 
