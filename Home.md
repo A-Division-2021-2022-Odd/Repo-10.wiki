@@ -59,22 +59,18 @@
 
 
 8) ##  BRACKETS AND MOUNTS
-![09](https://www.rockfordsystems.com/wp-content/uploads/2015/08/mounting-brackets-500.png)
+![09](https://www.rockfordsystems.com/wp-content/uploads/2015/08/mounting-brackets-500.png
 
 
-9) ##  SUPPORTING FRAMES
-![10](https://lh3.googleusercontent.com/proxy/soc5z7LsXymyt5owDYzpcdwLORvmu4N-qeH8qvg-C5c9yz8mDJGMQnDHMPeBUEpsq3whlFDSXCII7p5MiAhNbeprEkrO0MKePHkGm1AG0U9qBYnCfxgmfQv8P7GL0No1chKUDRET1VQoC7_F5sZgsJfMnOysUxJ31ocaln1vzVOMXYXG2qOERUpwXP6Y04KwWCXHKuIrxqBKGtd_sR2CK-jRTGOEQd9hMO1eZA)
-
-
-10) ## JOINTS AND FIXTURE
+09) ## JOINTS AND FIXTURE
 ![11](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTerDds8HcS8FwUKRnAxE2HkXg7stoNcc3d-w&usqp=CAU)
 
 
-11) ## COUPLINGS
+10) ## COUPLINGS
 ![12](https://lovejoy-inc.com/wp-content/uploads/2017/09/curved-jaw-group.jpg)
 
 
-12) ## PLC PROGRAMMING
+11) ## PLC PROGRAMMING
 ![13](https://www.innovativeautomation.com/wp-content/uploads/2016/08/PLC-Programming-in-Machine-Build.png)
 
 # ADVANTAGES 
@@ -143,6 +139,38 @@ fig.2 diagram
 |08|SUPPORTING FRAME|
 |09|MOUNTS|
 |10|JOINTS AND SCREWS|
+
+
+1) ### Blending rollers
+![01](https://3.imimg.com/data3/MJ/JS/MY-5166928/mechanical-plate-bending-machine-250x250-250x250.jpg)
+
+2) ### Spindle Wheel
+
+3) ### Chain Sprockets
+![03](https://4.imimg.com/data4/RI/BJ/MY-26246799/roller-chain-sprocket-500x500.jpg)
+
+4) ### Bearings
+![04](https://fractory.com/wp-content/uploads/2020/08/Types-of-bearings-1.jpg)
+
+5) ### Housing
+
+
+6) ### Screw
+![06](https://m.media-amazon.com/images/I/71qyVAzQjKL._SL1500_.jpg)
+
+7) ### Moving Roller
+![07](https://img2.exportersindia.com/product_images/bc-full/dir_112/3333514/ct-load-roller-skids-applied-on-moving-and-2041638.jpeg)
+
+8) ### Supporting Frame
+![08](https://coimages.sciencemuseumgroup.org.uk/images/353/289/medium_SMG00178411.jpg)
+
+9) ### Mechanical Mounts
+![09](https://www.standa.lt/images/catalog/b/self-centring-optics-mount.jpg)
+
+10) ### Joints and Screws 
+![10](https://www.oreilly.com/library/view/analysis-and-design/9781119276074/images/c03f000.jpg)
+
+
 
 
 
