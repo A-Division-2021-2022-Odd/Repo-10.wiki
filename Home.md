@@ -131,10 +131,10 @@ fig.2 diagram
 
 |SL.NO|NAME OF THE COMPONENTS|WORKING PRINCIPLE|
 |-----|----------------------|-----------------|
-|01|BENDING ROLLERS|
+|01|BENDING ROLLERS| A roll bender is a mechanical jig having three rollers used to bend a metal bar into a circular arc ,The rollers freely rotate about three parallel axis, which are arranged with uniform horizontal spacing.|
 |02|SPINDLE WHEEL|
-|03|CHAIN SPROCKETS|
-|04|BEARINGS|
+|03|CHAIN SPROCKETS|A chain and a sprocket drive is a type of power transmission in which a roller chain  engages with two or more toothed wheels or sprockets used in engines as a drive from crankshaft to camshaft.|
+|04|BEARINGS|A  bearing is a machine  element that constraints relative motion to only the desired motion, and reduces friction between a moving parts. Most bearings facilitate the desired motion by minimizing friction. Bearings are classified  broadly according to the type of operation, The motions allowed or to the direction of Loads applied to the parts.| 
 |05|HOUSING|
 |06|SCREW|
 |07|MOVING ROLLER|
