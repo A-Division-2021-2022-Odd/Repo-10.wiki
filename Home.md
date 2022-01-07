@@ -137,42 +137,46 @@ fig.2 diagram
 |04|BEARINGS|A  bearing is a machine  element that constraints relative motion to only the desired motion, and reduces friction between a moving parts. Most bearings facilitate the desired motion by minimizing friction. Bearings are classified  broadly according to the type of operation, The motions allowed or to the direction of Loads applied to the parts.| 
 |05|HOUSING|
 |06|SCREW| A screw is a mechanism that converts rotational motion to linear motion, and a torque to a linear force .It is one of the six classical simple machines. The most common form consists of a cylindrical shaft with helical grooves or ridges called threads around the outside.|   
-|07|MOVING ROLLER| The upper roller moves vertiacally
-|08|SUPPORTING FRAME|
-|09|MOUNTS|
-|10|JOINTS AND SCREWS|
+|07|MOVING ROLLER| The upper roller moves vertically at the center symmetrical position of the two lower rollers. It is obtained by the transmission of the screw nut and the worm. Rotational motion ,through the output gear of the   reducer meshing with the lower roller gear, provides torque for the rolled sheet.| 
+
 
 
 1) ### Blending rollers
 ![01](https://3.imimg.com/data3/MJ/JS/MY-5166928/mechanical-plate-bending-machine-250x250-250x250.jpg)
 
-2) ### Spindle Wheel
 
-3) ### Chain Sprockets
+2) ### Chain Sprockets
 ![03](https://4.imimg.com/data4/RI/BJ/MY-26246799/roller-chain-sprocket-500x500.jpg)
 
-4) ### Bearings
-![04](https://fractory.com/wp-content/uploads/2020/08/Types-of-bearings-1.jpg)
-
-5) ### Housing
+3) ### Bearings
+![05](https://i0.wp.com/studentlesson.com/wp-content/uploads/2020/08/bearings.jpg?fit=800%2C518&ssl=1)
 
 
-6) ### Screw
+4) ### Screw
 ![06](https://m.media-amazon.com/images/I/71qyVAzQjKL._SL1500_.jpg)
 
-7) ### Moving Roller
+5) ### Moving Roller
 ![07](https://img2.exportersindia.com/product_images/bc-full/dir_112/3333514/ct-load-roller-skids-applied-on-moving-and-2041638.jpeg)
 
-8) ### Supporting Frame
+6) ### Supporting Frame
 ![08](https://coimages.sciencemuseumgroup.org.uk/images/353/289/medium_SMG00178411.jpg)
 
-9) ### Mechanical Mounts
+7) ### Mechanical Mounts
 ![09](https://www.standa.lt/images/catalog/b/self-centring-optics-mount.jpg)
 
-10) ### Joints and Screws 
+8) ### Joints and Screws 
 ![10](https://www.oreilly.com/library/view/analysis-and-design/9781119276074/images/c03f000.jpg)
 
+## WORKING PRINCIPLE
 
+The automatic waste segregation machine is equipped with various devices such as conveyor belt ,uniform distributive machine, etc. The reasonable structure and configuration can guarantee the trash sorter to achieve fully automatic operation , avoid manual operation mistakes , reduce labor intensity and improve working efficiency.
+
+1)After the garbage truck entering the field, the garbage firstly will be unloaded on the loading platform ;the large pieces of garbage such as furniture, tree, large construction waste, is separated out by manual; then the garbage is conveyed to the plate feeder by the hopper ;there is an adjustable uniform 
+
+## ENVIROMENTAL FRIENDLY
+1. The special odor control system ensures that the workshop has a good environment  and protects the workers health.
+2. The fully sealed garbage sorting production process can reduce the pollution of the garbage.
+3. All the final products obtained from the waste segregation machine can be processed into useful resource or disposed of without generating any pollutant
 
 
 
