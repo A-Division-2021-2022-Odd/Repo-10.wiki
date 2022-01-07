@@ -136,8 +136,8 @@ fig.2 diagram
 |03|CHAIN SPROCKETS|A chain and a sprocket drive is a type of power transmission in which a roller chain  engages with two or more toothed wheels or sprockets used in engines as a drive from crankshaft to camshaft.|
 |04|BEARINGS|A  bearing is a machine  element that constraints relative motion to only the desired motion, and reduces friction between a moving parts. Most bearings facilitate the desired motion by minimizing friction. Bearings are classified  broadly according to the type of operation, The motions allowed or to the direction of Loads applied to the parts.| 
 |05|HOUSING|
-|06|SCREW|
-|07|MOVING ROLLER|
+|06|SCREW| A screw is a mechanism that converts rotational motion to linear motion, and a torque to a linear force .It is one of the six classical simple machines. The most common form consists of a cylindrical shaft with helical grooves or ridges called threads around the outside.|   
+|07|MOVING ROLLER| The upper roller moves vertiacally
 |08|SUPPORTING FRAME|
 |09|MOUNTS|
 |10|JOINTS AND SCREWS|
