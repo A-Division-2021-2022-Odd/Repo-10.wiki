@@ -1,0 +1,5 @@
+# PROBLEM DEFINATION
+
+## TABLE NO.1:QUESTION AND ANSWER
+|SL.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTIONS|
+|-----|---------|-------|------------------------------|
