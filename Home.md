@@ -83,11 +83,7 @@
 ## WORKING PRINCIPLE
 
 It works on the principle of detection of material type initially then identifies the size of material to push it to its destination by using sensor technology. The system consists of a conveyor belt to carry products from one end to collection baskets. It consists a color sensor to sense the type of products using color sense , the system now utilizes 3 pistons with piping and control valves to control their operations. The system is powered  by a PLC  to control the sorting system. 3 collection baskets are used to collect samples sorted by the pistons mounted parallel to each one . The  PLC coordinates with sensors and pistons valves in order to achieve the desired functionality and demonstrate the fully automated product sorting system.
-
-## PROBLEM DEFINATION
-   Design 6 PLC based product sorting bot which sorts products based on size. The machine should be user-friendly and should be fixed in one place . The machine should have safety measures to keep the machine safe. The machine should be semi-automatic and the cost of the product should not exceed 6000/-.
-The machine should occupy 6ft*6ft space and the machine should be ready in 3 months . The machine should sort atleast 3-4 products in one minute and the different size the machine should sort are small(5cm*5cm), medium(7cm*7cm), large(10cm*10cm). The machine should be unlocked through the phone and the machine should notify when the product is been scanned. There should be a notification when the process is complete.   
-
+ 
 # PERTINENT INFORMATION GATHERING
 ## NEED STATEMENT
 ### INTRODUCTION 
