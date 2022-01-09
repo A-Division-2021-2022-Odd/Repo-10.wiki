@@ -1,2 +1,18 @@
 ## 3.1 ESTABLISHING FUNCTIONS
 |SL.NO.|FUNCTIONS FROM USER PERSPECTIVE|FUNCTION FROM DESIGNER PERSPECTIVE|
+|------|-------------------------------|----------------------------------|
+|1||shooting the products|
+|2||control values to control opertions|
+|3||the system consists of conveyor belt to carry porducts from one place to basket|
+|4||senses objets of box's by size|
+|5||store's informations about the sizes of the box's|
+|6||analysing which product shoot in which box|
+|7||notifying after completions|
+|8||it senses the type of product by using barcode |
+|9||IR sensors detects the products|
+|10||stepper motor will push the product the container|
+|11||all operations are carried out by ardino uno|
+|12||to know the details LCD displays is used|
+|13||to unlock the machines through phone
+## Function Tree
+(chrome://fileicon/?path=C%3A%5CUsers%5Cuser%5CDownloads%5CWhatsApp+Image+2022-01-10+at+1.11.12+AM+%281%29.jpeg&scale=1x)
