@@ -15,4 +15,9 @@
 |12||to know the details LCD displays is used|
 |13||to unlock the machines through phone
 ## Function Tree
-(chrome://fileicon/?path=C%3A%5CUsers%5Cuser%5CDownloads%5CWhatsApp+Image+2022-01-10+at+1.11.12+AM+%281%29.jpeg&scale=1x)
+
+
+
+
+|sl.no| sub functions| mean 1| means 2| means 3| means 4|
+|-----|--------------|-------|--------|--------|--------|
