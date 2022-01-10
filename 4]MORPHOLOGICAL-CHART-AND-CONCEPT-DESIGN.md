@@ -21,4 +21,4 @@
 
 |sl.no| sub functions| mean 1| means 2| means 3| means 4|
 |-----|--------------|-------|--------|--------|--------|
-|01|barcode/ QR
+|01|barcode/ QR scanning|barcode|QR code|NFC tag||
