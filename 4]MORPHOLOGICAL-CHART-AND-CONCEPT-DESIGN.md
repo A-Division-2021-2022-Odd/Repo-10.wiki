@@ -1,10 +1,10 @@
 ## 3.1 ESTABLISHING FUNCTIONS
 |SL.NO.|FUNCTIONS FROM USER PERSPECTIVE|FUNCTION FROM DESIGNER PERSPECTIVE|
 |------|-------------------------------|----------------------------------|
-|1||shooting the products|
-|2||control values to control opertions|
-|3||the system consists of conveyor belt to carry porducts from one place to basket|
-|4||senses objets of box's by size|
+|1|machine should sort the product|shooting the products|
+|2|sorting must be based on different sizes|control values to control opertions|
+|3|machine should show how many boxes are sorted|the system consists of conveyor belt to carry porducts from one place to basket|
+|4|machines should sort minimum oroducts  |senses objets of box's by size|
 |5||store's informations about the sizes of the box's|
 |6||analysing which product shoot in which box|
 |7||notifying after completions|
