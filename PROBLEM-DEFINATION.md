@@ -3,7 +3,7 @@
 ## TABLE NO.1:QUESTION AND ANSWER
 |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTIONS|
 |-----|---------|-------|------------------------------|
-|01| What should be the purpose| sorting products based on sizes| objective|
+|01| What should be the purpose| sorting products based on dates| objective|
 |02|Should the machine be user friendly| yes, the machine should be user friendly| objective|
 |03|should the machine be fixed or portable| The machine should be fixed| objective|
 |04|do you want to keep the machine safe?| yes, there should be safety measures| objective|
@@ -23,13 +23,13 @@ STEP 1: Prepare a list of design objectives
 TABLE 2: OBEJECTIVES IDENTIFIED
 |SL.NO.|OBJECTIVES|
 |------|----------|
-|01|Sorting products based on size|
+|01|Sorting products based on dates|
 |02|The machine should be fixed|
 |03|The machine should be user-friendly|
 |04|Saftey measures|
 |05|The machine should be semi-automatic|
 ### Problem definition  version 1.1:
-Design a model that serves as a product sorting bot which sorts products based on size which should have safety measure and the machine should be  semi automatic .The model should be fixed in one place and should be user friendly.
+Design a model that serves as a product sorting bot which sorts products based on dates which should have safety measure and the machine should be  semi automatic .The model should be fixed in one place and should be user friendly.
 ## IDENTIFYING CLIENT'S CONSTRAINTS
 |SL.NO.|CONSTRAINTS|
 |------|-----------|
