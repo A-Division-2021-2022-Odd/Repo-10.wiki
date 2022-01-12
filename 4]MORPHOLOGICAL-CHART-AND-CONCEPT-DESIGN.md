@@ -29,4 +29,5 @@
 |04| Dectecting product | IR Sensors | proximity sensor | Ultrasnic sensor | photoelectric sensor |
 |05| Placing product | Robo hand | Stepper motor | Piston | Hydraulic lifter |
 |06| LED notification | Colour LED |SMD LED | Graphene LED | COB LED |
-
+|07|arudino fd|||||
+|08|beep notifications| buzzer||||
