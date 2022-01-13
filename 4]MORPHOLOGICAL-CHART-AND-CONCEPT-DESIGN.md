@@ -23,11 +23,11 @@
 
 |sl.no| sub functions| mean 1| means 2| means 3| means 4|
 |-----|--------------|-------|--------|--------|--------|
-|01|Scanning | barcode |QR code |NFC tag||
-|02| LCD Display|Monochrome| Multi colour |Vaccume fluroscent|Electro luminiscent|
-|03|product movement | Flat belt conveyor | Cleated belt conveyor | Portable belt conveyor | Powered roller conveyor |
-|04| Dectecting product | IR Sensors | proximity sensor | Ultrasnic sensor | photoelectric sensor |
-|05| Placing product | Robo hand | Stepper motor | Piston | Hydraulic lifter |
+|01|Scanning | barcode ![](https://tse4.mm.bing.net/th?id=OIP.6Y0sFySvn-y3qS5nP_gGgAHaFO&pid=Api&P=0&w=265&h=187)|QR code ![](https://tse1.mm.bing.net/th?id=OIP.CkNfJ3JY0gQrBAOUhnM0cwHaIX&pid=Api&P=0&w=149&h=168) |NFC tag ![](https://tse4.mm.bing.net/th?id=OIP.oOwp-zjZdf6EGhrfMI8DVAHaHa&pid=Api&P=0&w=163&h=163)|
+|02| LCD Display|Monochrome ![](https://tse2.mm.bing.net/th?id=OIP.HnCYyUF8422MGm0ChYjyJgHaE8&pid=Api&P=0&w=235&h=156)| Multi colour ![](https://tse3.mm.bing.net/th?id=OIP.oBdcSUJavzKPmdQ_BQApLwHaD5&pid=Api&P=0&w=360&h=190) |Vaccume fluroscent ![](https://tse4.mm.bing.net/th?id=OIP._TBsguDuTeDbLjEziC7Y9gHaCV&pid=Api&P=0&w=521&h=164)|Electro luminiscent ![](https://tse3.mm.bing.net/th?id=OIP.cE6geHwhZJY5AuBrHdKqUgHaD4&pid=Api&P=0&w=315&h=164)|
+|03|product movement | Flat belt conveyor ![](https://tse2.mm.bing.net/th?id=OIP.JCFSTooyo5to4QAdJS8hugHaE8&pid=Api&P=0&w=264&h=176) | Cleated belt conveyor ![](https://tse4.mm.bing.net/th?id=OIP.sb24--qt1l4YKVlpXh7OVgHaFN&pid=Api&P=0&w=218&h=153)| Portable belt conveyor![](https://tse2.mm.bing.net/th?id=OIP.rm7lZonSOaYNeC71lvBkqwHaD6&pid=Api&P=0&w=328&h=174) | Powered roller conveyor![](https://tse3.mm.bing.net/th?id=OIP.gB0Y3PcqAObg500GHaT4AgHaE7&pid=Api&P=0&w=234&h=155) |
+|04| Dectecting product | IR Sensors![](https://tse4.mm.bing.net/th?id=OIP.yoJh67NjIdJh1lgkZsNQPAHaGK&pid=Api&P=0&w=200&h=166) | proximity sensor ![](https://tse4.mm.bing.net/th?id=OIP.D73j99RG9ehviwfxJvxy8AHaHa&pid=Api&P=0&w=158&h=158)| Ultrasnic sensor ![](https://tse4.mm.bing.net/th?id=OIP.J8kF8DjgFh24UUKD8S69swHaHa&pid=Api&P=0&w=161&h=161)| photoelectric sensor ![](https://tse2.mm.bing.net/th?id=OIP.JkwKbYVgXTlIDbOln3PqUgHaHu&pid=Api&P=0&w=162&h=169)|
+|05| Placing product | Robo hand![](https://tse3.mm.bing.net/th?id=OIP.wfUqc6PvD6dOAqdBGWw34QHaE8&pid=Api&P=0&w=235&h=157) | Stepper motor![](https://tse1.mm.bing.net/th?id=OIP.f82jHvB6mTzR44iX8VNtfgHaHP&pid=Api&P=0&w=166&h=162) | Piston ![](https://tse1.mm.bing.net/th?id=OIP.wUBNmRxg8obmqkw05Mj3TAHaE7&pid=Api&P=0&w=254&h=169) | Hydraulic lifter |
 |06| LED notification | Colour LED |SMD LED | Graphene LED | COB LED |
 |07|arudino fd|||||
 |08|beep notifications| buzzer||||
