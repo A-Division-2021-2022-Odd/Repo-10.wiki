@@ -23,7 +23,7 @@
 
 |sl.no| sub functions| mean 1| means 2| means 3| means 4|
 |-----|--------------|-------|--------|--------|--------|
-|01|barcode | barcode |QR code |NFC tag||
+|01|Scanning | barcode |QR code |NFC tag||
 |02| LCD Display|Monochrome| Multi colour |Vaccume fluroscent|Electro luminiscent|
 |03|product movement | Flat belt conveyor | Cleated belt conveyor | Portable belt conveyor | Powered roller conveyor |
 |04| Dectecting product | IR Sensors | proximity sensor | Ultrasnic sensor | photoelectric sensor |
