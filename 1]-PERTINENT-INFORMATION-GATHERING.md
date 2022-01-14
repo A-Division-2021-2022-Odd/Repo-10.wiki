@@ -4,7 +4,7 @@
 |02|VRUSHABRAJ KALYANKAR|01FE21BME014|139|01fe21bme014@kletech.ac.in|7899424187|## 
 |03|VARAD V NAIK|01FE21BCV014|113|01fe21bcv014@kletech.ac.in|9591995276|
 |04|AAKASH BANDI|01FE21BME023|148|01fe21bme023@kletech.ac.in|9535055883|
-## INTRODUCTION
+## 1] INTRODUCTION
  Sorting systems are used to bridge between production and packing machinery. sorting system are used to sort items based on various criteria so that they can be packaged according. manual sorting is a time and effort intensive process. Automatic sorting system allow sort fast and efficient sorting of products. To demonstrate the sorting system we develop a PLC based sorting system project that uses pistons with color sensing system powered by PLC control to achieve this functionality.
 ## 
 ![01](https://i.ytimg.com/vi/-SVn6lxjBEo/maxresdefault.jpg) 
@@ -15,7 +15,7 @@
 
           FIG.2. DIAGRAM
 
-##  COMPONENTS
+## 2] COMPONENTS
 |SL.NO|NAME OF COMPONENTS|WORKING PRINCIPLE|
 |-----|------------------|-----------------|
 |01|CONVEYOR BELT| A conveyor belt is the carrying medium of a belt conveyor system. A belt conveyor system is one of the many types of conveyor systems. A conveyor belt consist of two or more pulleys, with a closed loop carrying medium- the conveyor belt-that- rotates about them.
@@ -31,7 +31,7 @@
 |11|COUPLING| A coupling is a device used to connect two shafts together at their end for the purpose of transmitting power. The primary purpose of coupling is to join two pieces of rotating equipment while permitting some degree of misalignment or end movement or both.
 |12|LADDDER LOGIC| Ladder logic has contacts that makes or break circuits to control coils . Each coil or contact corresponds to the status of a single bit in the programmable controller's memory.
 |13|PLC PROGRAMMING| PLC is a special computer device used in industrial control systems. due to its robust construction , exceptional functional features like sequential  control , counters and timers , ease of programming , reliable controlling capabilities  and ease of hardware usage -this PLC is used as more than a special purpose digital computers in industries as well as in other control system areas.
-
+## 3] PICTURES OF COMPONENTS
 1) ##  CONVEYOR BELT
 ![02](https://www.beidoou.com/wp-content/uploads/2020/03/conveyor-types-1200x675.jpg) 
 
@@ -73,27 +73,27 @@
 11) ## PLC PROGRAMMING
 ![13](https://www.innovativeautomation.com/wp-content/uploads/2016/08/PLC-Programming-in-Machine-Build.png)
 
-# ADVANTAGES 
+#  4]ADVANTAGES 
 * Using automated sorting machine, which reduces a lot of labor cost for companies to manage and store goods by automated sorting
 * Secured logistical sorter ,we produce the auto sorting system that has goods sorting secured and correct
 * The high sorting efficiency is the biggest advantage of this application of such systems . It plays a important role in storage and retrieval works, making sorting work efficient and warehousing further improved.
 
-## WORKING PRINCIPLE
+## 5] WORKING PRINCIPLE
 
 It works on the principle of detection of material type initially then identifies the size of material to push it to its destination by using sensor technology. The system consists of a conveyor belt to carry products from one end to collection baskets. It consists a color sensor to sense the type of products using color sense , the system now utilizes 3 pistons with piping and control valves to control their operations. The system is powered  by a PLC  to control the sorting system. 3 collection baskets are used to collect samples sorted by the pistons mounted parallel to each one . The  PLC coordinates with sensors and pistons valves in order to achieve the desired functionality and demonstrate the fully automated product sorting system.
  
 # PERTINENT INFORMATION GATHERING
-### INTRODUCTION 
+### 1] INTRODUCTION 
  By the use of this color sorting machine we can save the huge amount of time in the industry. It is economical. But in 1970's the color  sorting machines were truly promoted by japan sand south Korea and they were successful in commercializing and then it was introduced in china as it is a large agricultural country.
    
 ![01](https://i.ytimg.com/vi/g3i51hdfLaw/maxresdefault.jpg)  
-##  COMPONENTS 
+##  2] COMPONENTS 
 |SL.NO|NAME OF THE COMPONENT|WORKING PRINCIPLE|
 |-----|---------------------|-----------------|
 |01|ARDUINO NANO| Arduino Nano is a small , complete, and breadboard-friendly board based on the ATmega328. It has more  or less the same functionality of the Arduino Duemilanove, but in a different package.|
 |02|servo motor| A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position , velocity and acceleration. It consist of a suitable motor coupled to a sensor for position feedback . |
 |03|ICD Display| ICD Display unit which displays value of voltage , current, frequency ,temperature, pressure, flow and etc. Our display unit can be assembled from the range of 2 inch  display to 12 inch size.|
-
+## 3] PICTURES OF COMPONENTS
 1) ##  ARDUINO NANO
 ![01](https://5.imimg.com/data5/HF/CD/MY-15142712/arduino-nano-500x500.jpg) 
 
@@ -105,7 +105,7 @@ It works on the principle of detection of material type initially then identifie
 
  They detect the colors and seperate the items based on the colors when the item's passes before them using the sensor's . The color sorting machine can be traced back to 1930. At that timed, the American 'SEM COMPANY' and the British 'SORTEX COMPANY' Developed a rice color sorting machine ,but it was not promoted because the effect of color sorting was limited on the other hand production costs were high and the factory was not having purchasing power.  
 
-## ADVANTAGES
+##  4] ADVANTAGES
 * It helps in sorting of object based on three color approach. It also helps in counting of objects.
 * Automated system can be built using color sensors which help in completion of work in less time .Moreover human intervention is not needed.
 * Powerful and large memory color sensor ICs are available at low cost. This has driven its use in many applications.
@@ -113,8 +113,8 @@ It works on the principle of detection of material type initially then identifie
 * It is easy to change or modify manufacturing setups without even reprogramming the sensor device. This is beneficial in low volume manufacturing applications having frequent color variations. 
 
 # PERTINENT INFORMATION GATHERING
-## NEED STATEMENT
-### INTRODUCTION
+
+## 1] INTRODUCTION
  Rapid increase in volume and type of solid and hazardous waste due to continuous economic growth, urbanization and industrialization , is becoming a burgeoning problem for  national and local governments to ensure effective and sustainable management of waste. It is estimated that in 2006 the total amount of municipal solid waste generated globally reached 2.02 billion tones.
 
 ![01](https://wasterecyclingplant.com/wp-content/uploads/2019/05/Automatic-Waste-Segregation-Machine.jpg)
@@ -126,7 +126,7 @@ It works on the principle of detection of material type initially then identifie
 
 fig.2 diagram
 
-
+## 2] COMPONENTS
 |SL.NO|NAME OF THE COMPONENTS|WORKING PRINCIPLE|
 |-----|----------------------|-----------------|
 |01|BENDING ROLLERS| A roll bender is a mechanical jig having three rollers used to bend a metal bar into a circular arc ,The rollers freely rotate about three parallel axis, which are arranged with uniform horizontal spacing.|
@@ -137,7 +137,7 @@ fig.2 diagram
 |06|SCREW| A screw is a mechanism that converts rotational motion to linear motion, and a torque to a linear force .It is one of the six classical simple machines. The most common form consists of a cylindrical shaft with helical grooves or ridges called threads around the outside.|   
 |07|MOVING ROLLER| The upper roller moves vertically at the center symmetrical position of the two lower rollers. It is obtained by the transmission of the screw nut and the worm. Rotational motion ,through the output gear of the   reducer meshing with the lower roller gear, provides torque for the rolled sheet.| 
 
-
+## 3] PICTURES OF COMPONENTS
 
 1) ### Blending rollers
 ![01](https://3.imimg.com/data3/MJ/JS/MY-5166928/mechanical-plate-bending-machine-250x250-250x250.jpg)
@@ -165,13 +165,13 @@ fig.2 diagram
 8) ### Joints and Screws 
 ![10](https://www.oreilly.com/library/view/analysis-and-design/9781119276074/images/c03f000.jpg)
 
-## WORKING PRINCIPLE
+## 4] WORKING PRINCIPLE
 
 The automatic waste segregation machine is equipped with various devices such as conveyor belt ,uniform distributive machine, etc. The reasonable structure and configuration can guarantee the trash sorter to achieve fully automatic operation , avoid manual operation mistakes , reduce labor intensity and improve working efficiency.
 
 1)After the garbage truck entering the field, the garbage firstly will be unloaded on the loading platform ;the large pieces of garbage such as furniture, tree, large construction waste, is separated out by manual; then the garbage is conveyed to the plate feeder by the hopper ;there is an adjustable uniform 
 
-## ENVIROMENTAL FRIENDLY
+## 5] ENVIROMENTAL FRIENDLY
 1. The special odor control system ensures that the workshop has a good environment  and protects the workers health.
 2. The fully sealed garbage sorting production process can reduce the pollution of the garbage.
 3. All the final products obtained from the waste segregation machine can be processed into useful resource or disposed of without generating any pollutant
