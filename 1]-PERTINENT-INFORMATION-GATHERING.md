@@ -4,8 +4,6 @@
 |02|VRUSHABRAJ KALYANKAR|01FE21BME014|139|01fe21bme014@kletech.ac.in|7899424187|## 
 |03|VARAD V NAIK|01FE21BCV014|113|01fe21bcv014@kletech.ac.in|9591995276|
 |04|AAKASH BANDI|01FE21BME023|148|01fe21bme023@kletech.ac.in|9535055883|
-
-# PERTINENT INFORMATION GATHERING
 ## INTRODUCTION
  Sorting systems are used to bridge between production and packing machinery. sorting system are used to sort items based on various criteria so that they can be packaged according. manual sorting is a time and effort intensive process. Automatic sorting system allow sort fast and efficient sorting of products. To demonstrate the sorting system we develop a PLC based sorting system project that uses pistons with color sensing system powered by PLC control to achieve this functionality.
 ## 
