@@ -1,4 +1,4 @@
-## 3.1 ESTABLISHING FUNCTIONS
+##  ACTIVITY 3.1 ESTABLISHING FUNCTIONS
 |SL.NO.|FUNCTIONS FROM USER PERSPECTIVE|FUNCTION FROM DESIGNER PERSPECTIVE|
 |------|-------------------------------|----------------------------------|
 |1|machine should sort the product|shooting the products|
@@ -14,12 +14,12 @@
 |11||all operations are carried out by ardino uno|
 |12||to know the details LCD displays is used|
 |13||to unlock the machines through phone
-## Function Tree
+## ACTIVITY 3.2 Function Tree
 
 ![](chrome://fileicon/?path=C%3A%5CUsers%5Cuser%5CDownloads%5CWhatsApp+Image+2022-01-10+at+1.11.12+AM+%281%29.jpeg&scale=1x)
 
 
-
+ACTIVITY 3.3 MORPHOLOGYCAL CHART
 
 |sl.no| sub functions| mean 1| means 2| means 3| means 4|
 |-----|--------------|-------|--------|--------|--------|
@@ -31,3 +31,8 @@
 |06| LED notification| Colour LED ![](https://d114hh0cykhyb0.cloudfront.net/images/uploads/5mm-clear-tri-color-led0.jpg) |SMD LED ![](https://www.mengsled.com/wp-content/uploads/2016/12/110110149-17.jpg) | Graphene LED!![](https://tse4.mm.bing.net/th?id=OIP.yusM73g92aYG_s0X06NXegHaEx&pid=Api&P=0&w=244&h=157) | COB LED ![](https://tse4.mm.bing.net/th?id=OIP.gcxMmFSehT427tTDqCwr2QHaGV&pid=Api&P=0&w=199&h=170)|
 |07|beep notifications| buzzer![](https://tse3.mm.bing.net/th?id=OIP.-sINUAG3RJwqUKmCASRBZAHaHa&pid=Api&P=0&w=167&h=167)|Alaram![](https://tse2.mm.bing.net/th?id=OIP.mBVMPTjiqr-u3ApqjUfOIQHaHa&pid=Api&P=0&w=162&h=162)|||
 |Scanners| ccd camera![](https://tse4.mm.bing.net/th?id=OIP.79G8eYNX76ce0hCS-GTg_AHaHa&pid=Api&P=0&w=167&h=167)| pos scanner![](https://tse4.mm.bing.net/th?id=OIP.IeimGoE4I9Ft8J0KeFkSxgEfDZ&pid=Api&P=0&w=220&h=167)|Mobile phone![](https://tse2.mm.bing.net/th?id=OIP.ADzD7bRfgVFOnIrXO0yDGAHaE8&pid=Api&P=0&w=250&h=166)|
+
+
+ACTIVITY 3.4
+
+|
