@@ -169,7 +169,16 @@ fig.2 diagram
 
 The automatic waste segregation machine is equipped with various devices such as conveyor belt ,uniform distributive machine, etc. The reasonable structure and configuration can guarantee the trash sorter to achieve fully automatic operation , avoid manual operation mistakes , reduce labor intensity and improve working efficiency.
 
-1)After the garbage truck entering the field, the garbage firstly will be unloaded on the loading platform ;the large pieces of garbage such as furniture, tree, large construction waste, is separated out by manual; then the garbage is conveyed to the plate feeder by the hopper ;there is an adjustable uniform 
+1)After the garbage truck entering the field, the garbage firstly will be unloaded on the loading platform ;the large pieces of garbage such as furniture, tree, large construction waste, is separated out by manual; then the garbage is conveyed to the plate feeder by the hopper ;there is an adjustable uniform garbage distributing  machine added in the back of the plate feeder , coordinated with each other to rotary ,and the height can be adjusted , which plays a role in feeding uniformly and ensuring the normal and efficient work of the follow -up equipment.
+
+2)After evenly distributed by the distributing machine, the municipal solid waste is conveyed to manual sorting platform by belt conveyor, where the workers will sort the large objects contained in the municipal solid waste out, including quilts, cotton clothes , truck, branches , long sticks and hazardous waste will be also selected out.
+
+3)The waste having been sorted by manual is sent to rotating screening treatment ; according to the requirement of this process , we set the sieve plate aperture of the screening  machine as 50mm; the machine can divide the MSW into parts, materials larger than 50 mm on the sieve and the materials smaller than 50mm under the sieve.
+
+4)The  waste materials that are smaller than 50mm are mainly organic matter ,  which go through the hanging magnetic separator to select out iron materials (ex- caps, batteries, coins) the the remaining waste is sent to compost workshop for composting.
+
+5)The materials larger than 50mm go through the magnetic separator to select out the iron material including iron beverage cans and iron cans then the remaining materials larger than 50mm are sent to bag breaker machine for breaking up the waste in the bags and then sent to comprehensive winnowing machine can sort out  three kinds of material firstly , light waste plastics; secondly ,heavy materials (bricks and stones , rubber overshoes ,tiles);third , secondary heavy material (hard plastic , textile , rubber products, wet paper product, etc)    
+
 
 ## 5] ENVIROMENTAL FRIENDLY
 1. The special odor control system ensures that the workshop has a good environment  and protects the workers health.
