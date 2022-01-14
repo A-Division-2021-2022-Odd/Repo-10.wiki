@@ -19,7 +19,7 @@
 ![](chrome://fileicon/?path=C%3A%5CUsers%5Cuser%5CDownloads%5CWhatsApp+Image+2022-01-10+at+1.11.12+AM+%281%29.jpeg&scale=1x)
 
 
-ACTIVITY 3.3 MORPHOLOGYCAL CHART
+## ACTIVITY 3.3 MORPHOLOGYCAL CHART
 
 |sl.no| sub functions| mean 1| means 2| means 3| means 4|
 |-----|--------------|-------|--------|--------|--------|
@@ -33,7 +33,7 @@ ACTIVITY 3.3 MORPHOLOGYCAL CHART
 |Scanners| ccd camera![](https://tse4.mm.bing.net/th?id=OIP.79G8eYNX76ce0hCS-GTg_AHaHa&pid=Api&P=0&w=167&h=167)| pos scanner![](https://tse4.mm.bing.net/th?id=OIP.IeimGoE4I9Ft8J0KeFkSxgEfDZ&pid=Api&P=0&w=220&h=167)|Mobile phone![](https://tse2.mm.bing.net/th?id=OIP.ADzD7bRfgVFOnIrXO0yDGAHaE8&pid=Api&P=0&w=250&h=166)|
 
 
-ACTIVITY 3.4 SELECTION OF MEANS FOR EACH CONCEPTS
+## ACTIVITY 3.4 SELECTION OF MEANS FOR EACH CONCEPTS
 
 
 |SL.NO.|SUB-FUNCTIONS|CONCEPT 1|CONCEPT2|CONCEPT 3|CONCEPET 4|
