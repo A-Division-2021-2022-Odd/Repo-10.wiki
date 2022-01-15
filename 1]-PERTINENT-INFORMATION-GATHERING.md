@@ -185,11 +185,5 @@ The automatic waste segregation machine is equipped with various devices such as
 2. The fully sealed garbage sorting production process can reduce the pollution of the garbage.
 3. All the final products obtained from the waste segregation machine can be processed into useful resource or disposed of without generating any pollutant.
  
-## LINKS
-|SL.NO.|PERTINENT INFORMATION NO.|LINKS|COURTOSY|
-|------|-------------------------|-----|--------|
-|01| PLC SIZE SORTING MACHINE|[https://youtu.be/-SVn6lxjBEo](01) | Nevon project|
-|02|color sorting machine|[https://youtu.be/g3i51hdfLaw](02)  |how to mechatronic|
-|03|waste sorting bot|[https://youtu.be/eqHOGgubjZ4](03) | beston technology|
 
 
