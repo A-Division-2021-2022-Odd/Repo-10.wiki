@@ -82,6 +82,9 @@
 
 It works on the principle of detection of material type initially then identifies the size of material to push it to its destination by using sensor technology. The system consists of a conveyor belt to carry products from one end to collection baskets. It consists a color sensor to sense the type of products using color sense , the system now utilizes 3 pistons with piping and control valves to control their operations. The system is powered  by a PLC  to control the sorting system. 3 collection baskets are used to collect samples sorted by the pistons mounted parallel to each one . The  PLC coordinates with sensors and pistons valves in order to achieve the desired functionality and demonstrate the fully automated product sorting system.
  
+## LINKS
+[https://youtu.be/-SVn6lxjBEo](VIDEO LINK)
+
 # PERTINENT INFORMATION GATHERING
 ### 1] INTRODUCTION 
  By the use of this color sorting machine we can save the huge amount of time in the industry. It is economical. But in 1970's the color  sorting machines were truly promoted by japan sand south Korea and they were successful in commercializing and then it was introduced in china as it is a large agricultural country.
@@ -111,6 +114,9 @@ It works on the principle of detection of material type initially then identifie
 * Powerful and large memory color sensor ICs are available at low cost. This has driven its use in many applications.
 * With the advancement of technology and memory loaded with color intensity data , color sensor controller can store and and can make color matching decisions on unlimited number of colors virtually.
 * It is easy to change or modify manufacturing setups without even reprogramming the sensor device. This is beneficial in low volume manufacturing applications having frequent color variations. 
+
+## LINKS
+[https://youtu.be/g3i51hdfLaw](VIDEO LINK 2)
 
 # PERTINENT INFORMATION GATHERING
 
@@ -185,5 +191,7 @@ The automatic waste segregation machine is equipped with various devices such as
 2. The fully sealed garbage sorting production process can reduce the pollution of the garbage.
 3. All the final products obtained from the waste segregation machine can be processed into useful resource or disposed of without generating any pollutant.
  
+## LINKS
+[https://youtu.be/EnIkQnR3DDw](VIDEO LINK 3)
 
 
