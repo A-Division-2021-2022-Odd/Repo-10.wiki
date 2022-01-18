@@ -10,4 +10,11 @@
 |01||
 |02||
 |03||
-|04||
+|04||  
+
+## ACTIVITY 2.3 INTERACTION DETAILS
+|SUBSYSTEMS 1|SUBSYSTEM 2|SUBSYSTEM 3|SUBSYSTEM 4|
+|------------|-----------|-----------|-----------|
+|SPECIAL INTERACTION|
+|DATA|
+|M
