@@ -16,7 +16,9 @@
 |13||to unlock the machines through phone
 ## ACTIVITY 3.2 Function Tree
 
-![](chrome://fileicon/?path=C%3A%5CUsers%5Cuser%5CDownloads%5CWhatsApp+Image+2022-01-10+at+1.11.12+AM+%281%29.jpeg&scale=1x)
+
+
+
 
 
 ## ACTIVITY 3.3 MORPHOLOGYCAL CHART
