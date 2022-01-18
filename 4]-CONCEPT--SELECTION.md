@@ -23,7 +23,7 @@
 
 |DESIGN NO.|OBJECTIVE |SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
 |----------|----------|---------------|---------------------------|
-|DESIGN 1|SEMI-AUTOMATIC|
+|DESIGN 1|SEMI-AUTOMATIC|-9|
 ||COST|
 || USER-FRIENDLY|
 || FIXED|
