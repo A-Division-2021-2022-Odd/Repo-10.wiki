@@ -83,7 +83,10 @@
 It works on the principle of detection of material type initially then identifies the size of material to push it to its destination by using sensor technology. The system consists of a conveyor belt to carry products from one end to collection baskets. It consists a color sensor to sense the type of products using color sense , the system now utilizes 3 pistons with piping and control valves to control their operations. The system is powered  by a PLC  to control the sorting system. 3 collection baskets are used to collect samples sorted by the pistons mounted parallel to each one . The  PLC coordinates with sensors and pistons valves in order to achieve the desired functionality and demonstrate the fully automated product sorting system.
  
 ## LINKS
-[https://youtu.be/-SVn6lxjBEo](VIDEO LINK)
+ YOUTUBE -[https://youtu.be/-SVn6lxjBEo] (VIDEO LINK)
+
+### REFERANCE
+ GOOGLE - INFORMATION AND PHOTO
 
 # PERTINENT INFORMATION GATHERING
 ### 1] INTRODUCTION 
@@ -116,9 +119,13 @@ It works on the principle of detection of material type initially then identifie
 * It is easy to change or modify manufacturing setups without even reprogramming the sensor device. This is beneficial in low volume manufacturing applications having frequent color variations. 
 
 ## LINKS
-[https://youtu.be/g3i51hdfLaw](VIDEO LINK 2)
+YOUTUBE - [https://youtu.be/g3i51hdfLaw] (VIDEO LINK 2)
 
+### REFERANCE
+
+ GOOGLE-INFORMATION AND PHOTO
 # PERTINENT INFORMATION GATHERING
+
 
 ## 1] INTRODUCTION
  Rapid increase in volume and type of solid and hazardous waste due to continuous economic growth, urbanization and industrialization , is becoming a burgeoning problem for  national and local governments to ensure effective and sustainable management of waste. It is estimated that in 2006 the total amount of municipal solid waste generated globally reached 2.02 billion tones.
@@ -192,6 +199,9 @@ The automatic waste segregation machine is equipped with various devices such as
 3. All the final products obtained from the waste segregation machine can be processed into useful resource or disposed of without generating any pollutant.
  
 ## LINKS
-[https://youtu.be/EnIkQnR3DDw](VIDEO LINK 3)
+YOUTUBE- [https://youtu.be/EnIkQnR3DDw] (VIDEO LINK 3)
 
+### REFERANCE
+
+GOOGLE- INFORMATION AND PHOTOS
 
