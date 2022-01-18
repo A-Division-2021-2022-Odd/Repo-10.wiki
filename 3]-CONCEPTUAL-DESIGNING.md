@@ -46,5 +46,5 @@
 |04|DETECTING PRODUCT||||IR SENSOR|
 |05|PLACING PRODUCT| piston| stepper motor| hydraulic lift| Robotic hand|
 |06|NOTIFICATION|| alaram | beep|
-|07|SCANNER|||| through phone|
+|07|SCANNER||POS SCANER|CCD CAMERA| through phone|
 
