@@ -41,10 +41,10 @@
 |SL.NO.|SUB-FUNCTIONS|CONCEPT 1|CONCEPT2|CONCEPT 3|CONCEPET 4|
 |------|-------------|---------|--------|---------|----------|
 |01|SCANNING||||NFC tags|
-|02|DISPLAYING|||||LCD Display|
-|03|PRODUCT MOVEMENT||||| FLAT CONVEYOR BELT|
-|04|DETECTING PRODUCT|||||IR SENSOR|
-|05|PLACING PRODUCT|||||Robotic hand|
-|06|NOTIFICATION||||| beep|
-|07|SCANNER||||| through phone|
+|02|DISPLAYING||||LCD Display|
+|03|PRODUCT MOVEMENT|||| FLAT CONVEYOR BELT|
+|04|DETECTING PRODUCT||||IR SENSOR|
+|05|PLACING PRODUCT||||Robotic hand|
+|06|NOTIFICATION|||| beep|
+|07|SCANNER|||| through phone|
 
