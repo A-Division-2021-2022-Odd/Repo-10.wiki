@@ -17,7 +17,7 @@
 ## ACTIVITY 3.2 Function Tree
 
 
-
+![FUNTION TREE](https://github.com/A-Division-2021-2022-Odd/Repo-10/blob/main/WhatsApp%20Image%202022-01-18%20at%2010.55.39%20PM.jpeg)
 
 
 
