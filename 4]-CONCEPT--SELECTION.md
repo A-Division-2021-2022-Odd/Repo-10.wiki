@@ -7,9 +7,15 @@
 |SEMI-AUTOMATIC|  9  |                  
 |USER FRIENDLY|  7  |
 
-### CONCEPT DESIGN 1
+### CONCEPT DESIGN 1:
 
 ![Concept design 1](https://github.com/A-Division-2021-2022-Odd/Repo-10/blob/main/WhatsApp%20Image%202022-01-18%20at%2010.51.44%20PM.jpeg)
+
+### CONCEPT DESIGN 2: 
+
+![Concept design 2](https://github.com/A-Division-2021-2022-Odd/Repo-10/blob/main/WhatsApp%20Image%202022-01-18%20at%2010.52.15%20PM.jpeg)
+
+
 
 ## TASK 2:WRITE A PUGH CHART FOR THE 4 ALTERNATIVE DESIGN SHOWN IN FIGURE
 |DESIGN OBJECTIVE|WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
