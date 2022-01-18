@@ -3,7 +3,7 @@
 ## TABLE NO.1:QUESTION AND ANSWER
 |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTIONS|
 |-----|---------|-------|------------------------------|
-|01| What should be the purpose| sorting products based on dates| objective|
+|01| What should be the purpose| sorting products based on books| objective|
 |02|Should the machine be user friendly| yes, the machine should be user friendly| objective|
 |03|should the machine be fixed or portable| The machine should be fixed| objective|
 |04|do you want to keep the machine safe?| yes, there should be safety measures| objective|
