@@ -51,9 +51,9 @@
 ||COST|-8|exceed budget|
 ||USER-FRIENDLY|-7|less user friendly|
 ||SAFETY|10|less safer|
-|DESIGN 4|SEMI-AUTOMATIC|0|
+|DESIGN 4|SEMI-AUTOMATIC|0|no human interference|
 ||COST|0|exeecd budget|
-||USER-FRIENDLY|0|
+||USER-FRIENDLY|0|very less user friendly|
 ||SAFETY|0|less safer|
 
  ### FINALIZED CONCEPT 
