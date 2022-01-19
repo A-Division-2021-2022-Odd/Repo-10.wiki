@@ -40,11 +40,11 @@
 
 |SL.NO.|SUB-FUNCTIONS|CONCEPT 1|CONCEPT2|CONCEPT 3|CONCEPET 4|
 |------|-------------|---------|--------|---------|----------|
-|01|SCANNING|proximity scanner|QR CODE |BARCODE|NFC tags|
-|02|DISPLAYING|vaccum fluruscent display|LED DISPLAY ||LCD Display|
-|03|PRODUCT MOVEMENT|portable belt conveyor|powered roller conveyor|| FLAT CONVEYOR BELT|
-|04|DETECTING PRODUCT|size or color |IR Sensor||IR SENSOR|
+|01|SCANNING|proximity scanner| QR CODE |BARCODE|NFC tags|
+|02|DISPLAYING|vaccum fluorescent display| LED DISPLAY ||LCD Display|
+|03|PRODUCT MOVEMENT| portable belt conveyor| powered roller conveyor| flat conveyor belt|
+|04|DETECTING PRODUCT| or color |IR Sensor||photoelectric sensor|
 |05|PLACING PRODUCT| piston| stepper motor| hydraulic lift| Robotic hand|
-|06|NOTIFICATION|electromagnetic actuation| alaram ||beep|
-|07|SCANNER|size or color|POS SCANER|CCD CAMERA| through phone|
+|06|NOTIFICATION|electromagnetic actuation| alarm ||beep|
+|07|SCANNER|size or color| POS SCANER|CCD CAMERA| through phone|
 
