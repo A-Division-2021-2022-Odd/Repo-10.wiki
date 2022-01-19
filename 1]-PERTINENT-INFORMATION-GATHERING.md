@@ -197,6 +197,59 @@ The automatic waste segregation machine is equipped with various devices such as
 1. The special odor control system ensures that the workshop has a good environment  and protects the workers health.
 2. The fully sealed garbage sorting production process can reduce the pollution of the garbage.
 3. All the final products obtained from the waste segregation machine can be processed into useful resource or disposed of without generating any pollutant.
+
+# BARCODE:
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/UPC-A-036000291452.svg/220px-UPC-A-036000291452.svg.png)
+
+ A barcode or bar code is a method of representing data in a visual, machine-readable form. Initially, barcodes represented data by varying the widths
+ and spacings of parallel lines. These barcodes, now commonly referred to as linear or one-dimensional (1D), can be scanned by special optical scanners, 
+ called barcode readers, of which there are several types. later, two-dimensional (2D) variants were developed, using rectangles, dots, hexagons and 
+ other patterns, called matrix codes or 2D barcodes, although they do not use bars as such. 2D barcodes can be read using purpose-built 2D optical 
+ scanners, which exist in a few different forms. 2D barcodes can also be read by a digital camera connected to a microcomputer running software that 
+ takes a photographic image of the barcode and analyzes the image to deconstruct and decode the 2D barcode. A mobile device with an inbuilt camera, such 
+ as smartphone, can function as the latter type of 2D barcode reader using specialized application software (The same sort of mobile device could also 
+ read 1D barcodes, depending on the application software). 
+  
+# QR CODE:
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/QR_code_for_mobile_English_Wikipedia.svg/220px-QR_code_for_mobile_English_Wikipedia.svg.png)
+
+A QR code (an initialism for Quick Response code) is a type of matrix barcode (or two-dimensional barcode)[1][2] invented in 1994 by the Japanese automotive company Denso Wave.[3][4] A barcode is a machine-readable optical label that can contain information about the item to which it is attached. In practice, QR codes often contain data for a locator, identifier, or tracker that points to a website or application. A QR code uses four standardized encoding modes (numeric, alphanumeric, byte/binary, and kanji) to store data efficiently; extensions may also be used.
+
+The Quick Response system became popular outside the automotive industry due to its fast readability and greater storage capacity compared to standard UPC barcodes. Applications include product tracking, item identification, time tracking, document management, and general marketing.
+
+A QR code consists of black squares arranged in a square grid on a white backgrounds, which can be read by an imaging device such as a camera, and processed using Reed–Solomon error correction until the image can be appropriately interpreted. The required data is then extracted from patterns that are present in both horizontal and vertical components of the image.
+         
+# NFC TAGS(NEAR FIELDS COMMUNICATIONS):
+
+![](https://ce8dc832c.cloudimg.io/v7/_cdn_/13/C6/40/00/0/289841_1.jpg?width=640&height=480&wat=1&wat_url=_tme-wrk_%2Ftme_new.png&wat_scale=100p&ci_sign=20434a55f7df896d37a9a2d779e9e2c77d5f9f0d)
+
+Near-field communication (NFC) is a set of communication protocols that enables communication between two electronic devices over a distance of 4 cm (11⁄2 in) or less.NFC offers a low-speed connection through a simple setup that can be used to bootstrap more-capable wireless connections.
+
+NFC devices can act as electronic identity documents and keycards.They are used in contactless payment systems and allow mobile payment replacing or supplementing systems such as credit cards and electronic ticket smart cards. These are sometimes called NFC/CTLS or CTLS NFC, with contactless abbreviated as CTLS. NFC can be used to share small files such as contacts and for bootstrapping fast connections to share larger media such as photos, videos, and other files.
+
+# BARCODE SCANNER:
+
+![](https://5.imimg.com/data5/XY/HL/BR/ANDROID-1425418/1563686705239-jpg-500x500.jpg)
+
+A barcode reader (or barcode scanner) is an electronic device that can read and output printed
+barcodes to a computer. Like a flatbed scanner, it consists of a light source, a lens and a light
+sensor translating optical impulses into electrical ones. Additionally, nearly all barcode
+readers contain decoder circuitry analyzing the barcode's image data provided by the sensor
+and sending the barcode's content to the scanner's output port
+
+It is an electronic device that can read the printed barcodes. It consists of a light source, a
+lens and a light sensor translating optical impulses into electrical pulses. In this paper, we are
+using Barcode scanner to read the printed PIN codes as barcodes which is shown in
+
+# QR CODE SCANNER:
+
+![](https://4.imimg.com/data4/YH/IG/MY-20740056/toshiba-laser-barcode-scanner-500x500.jpg)
+
+A QR code scanner is an optical scanning device that's able to read QR codes. Most tablets and smartphones have BUILD-in QR code scanners in their cameras. That means you can likely POINT your camera at a QR code and be able to scan and read it. 
+
+A QR reader can identify a standard QR code BASED on the three large squares outside the QR code. Once it has identified these three shapes, it knows that everything contained inside the square is a QR code. The QR READER then analyzes the QR code by breaking the whole thing down to a grid.
  
 ## LINKS
 YOUTUBE- [https://youtu.be/EnIkQnR3DDw] (VIDEO LINK 3)
