@@ -32,7 +32,7 @@
 |05| Placing product | Robot hand![](https://tse3.mm.bing.net/th?id=OIP.wfUqc6PvD6dOAqdBGWw34QHaE8&pid=Api&P=0&w=235&h=157) | Stepper motor![](https://tse1.mm.bing.net/th?id=OIP.f82jHvB6mTzR44iX8VNtfgHaHP&pid=Api&P=0&w=166&h=162) | Piston ![](https://tse1.mm.bing.net/th?id=OIP.wUBNmRxg8obmqkw05Mj3TAHaE7&pid=Api&P=0&w=254&h=169) | Hydraulic lifter lifter![](https://www.llmhandling.co.uk/wp-content/uploads/2020/01/jcb-hydraulic-lifter.jpg) |
 |06| LED notification| Colour LED ![](https://d114hh0cykhyb0.cloudfront.net/images/uploads/5mm-clear-tri-color-led0.jpg) |SMD LED ![](https://www.mengsled.com/wp-content/uploads/2016/12/110110149-17.jpg) | Graphene LED!![](https://tse4.mm.bing.net/th?id=OIP.yusM73g92aYG_s0X06NXegHaEx&pid=Api&P=0&w=244&h=157) | COB LED ![](https://tse4.mm.bing.net/th?id=OIP.gcxMmFSehT427tTDqCwr2QHaGV&pid=Api&P=0&w=199&h=170)|
 |07|beep notifications| buzzer![](https://tse3.mm.bing.net/th?id=OIP.-sINUAG3RJwqUKmCASRBZAHaHa&pid=Api&P=0&w=167&h=167)|Alaram![](https://tse2.mm.bing.net/th?id=OIP.mBVMPTjiqr-u3ApqjUfOIQHaHa&pid=Api&P=0&w=162&h=162)|||
-|Scanners| ccd camera![](https://tse4.mm.bing.net/th?id=OIP.79G8eYNX76ce0hCS-GTg_AHaHa&pid=Api&P=0&w=167&h=167)| pos scanner![](https://tse4.mm.bing.net/th?id=OIP.IeimGoE4I9Ft8J0KeFkSxgEfDZ&pid=Api&P=0&w=220&h=167)|Mobile phone![](https://tse2.mm.bing.net/th?id=OIP.ADzD7bRfgVFOnIrXO0yDGAHaE8&pid=Api&P=0&w=250&h=166)|
+|08|Scanners| ccd camera![](https://tse4.mm.bing.net/th?id=OIP.79G8eYNX76ce0hCS-GTg_AHaHa&pid=Api&P=0&w=167&h=167)| pos scanner![](https://tse4.mm.bing.net/th?id=OIP.IeimGoE4I9Ft8J0KeFkSxgEfDZ&pid=Api&P=0&w=220&h=167)|Mobile phone![](https://tse2.mm.bing.net/th?id=OIP.ADzD7bRfgVFOnIrXO0yDGAHaE8&pid=Api&P=0&w=250&h=166)|
 
 
 ## ACTIVITY 3.4 SELECTION OF MEANS FOR EACH CONCEPTS
