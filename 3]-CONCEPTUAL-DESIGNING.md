@@ -8,7 +8,7 @@
 |5|machine should be user friendly|store's information's about the sizes of the box's|
 |6|it should use barcode|analysing which product shoot in which box|
 |7|where does the books sort |notifying after completions|
-|8||it senses the type of product by using barcode |
+|8|machine should detect the obstacles|it senses the type of product by using barcode |
 |9||IR sensors detects the products|
 |10||stepper motor will push the product the container|
 |11||all operations are carried out by Arduino uno|
