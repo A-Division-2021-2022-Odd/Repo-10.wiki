@@ -1,10 +1,10 @@
 ##  ACTIVITY 3.1 ESTABLISHING FUNCTIONS
 |SL.NO.|FUNCTIONS FROM USER PERSPECTIVE|FUNCTION FROM DESIGNER PERSPECTIVE|
 |------|-------------------------------|----------------------------------|
-|1|machine should sort the product| shooting the products|
-|2|sorting must be based on different sizes| control values to control operations|
-|3|machine should show how many boxes are sorted| The system consists of conveyor belt to carry products from one place to basket|
-|4|machines should sort minimum products  |senses objects of box's by size|
+|1|machine should sort based on Subject of the books| shooting the products|
+|2|sorting must be based on different subjects| control values to control operations|
+|3|machine should show how many books are sorted| The system consists of conveyor belt to carry products from one place to basket|
+|4| |senses objects of box's by size|
 |5||store's information's about the sizes of the box's|
 |6||analysing which product shoot in which box|
 |7||notifying after completions|
