@@ -47,9 +47,9 @@ Design a model that serves as a product sorting bot which sorts products based o
 |-----|--------|
 |01|unlocking through phone|
 |02|notification beep after completion of process|
-|03|displaying number of product|
+|03|displaying number of books|
 |04|led light while scanning|
-|05|movement of piston|
+|05|movement of stepper motor|
 |06|indicating the filling of container|
 ### Problem definition version 1.3:
-Design a model that serves as a product sorting bot which sorts products based on subjects of the books which should have safety measures and the machine should be semi-automatic. The model should be fixed in one place and should be user friendly. The machine should be 6ft*6ft in size and the cost of the machine should be 6000/-. The machine should be ready with in 3 months and the machine should sort different subject. The product should sort at least 3-4  books on 1 minute. The machine should have led light while scanning. The movement of piston is to push the book into the container. The machine should be unlocked through the phone. There should be beep notification after completion of the process. The number of products sorted should be displayed .indicating after the container is full. 
+Design a model that serves as a product sorting bot which sorts products based on subjects of the books which should have safety measures and the machine should be semi-automatic. The model should be fixed in one place and should be user friendly. The machine should be 6ft*6ft in size and the cost of the machine should be 6000/-. The machine should be ready with in 3 months and the machine should sort different subject. The machine should sort at least 3-4  books according to subject in 1 minute. The machine should have led light while scanning. The movement of stepper motor is to push the book into the container. The machine should be unlocked through the phone. There should be beep notification after completion of the process. The number of products sorted should be displayed .Indicating after the container is full. 
