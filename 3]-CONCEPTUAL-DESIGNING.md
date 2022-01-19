@@ -42,9 +42,9 @@
 |------|-------------|---------|--------|---------|----------|
 |01|SCANNING||QR CODE |BARCODE|NFC tags|
 |02|DISPLAYING||LED DISPLAY ||LCD Display|
-|03|PRODUCT MOVEMENT|||| FLAT CONVEYOR BELT|
-|04|DETECTING PRODUCT||||IR SENSOR|
+|03|PRODUCT MOVEMENT||powered roller conveyor|| FLAT CONVEYOR BELT|
+|04|DETECTING PRODUCT||IR Sensor||IR SENSOR|
 |05|PLACING PRODUCT| piston| stepper motor| hydraulic lift| Robotic hand|
-|06|NOTIFICATION|| alaram | beep|
+|06|NOTIFICATION|| alaram ||beep|
 |07|SCANNER||POS SCANER|CCD CAMERA| through phone|
 
