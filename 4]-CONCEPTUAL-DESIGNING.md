@@ -45,6 +45,6 @@
 |03|PRODUCT MOVEMENT| portable belt conveyor| powered roller conveyor| flat conveyor belt|
 |04|DETECTING PRODUCT|  proximity sensor |IR Sensor| ultrasonic sensor| photoelectric sensor|
 |05|PLACING PRODUCT| piston| stepper motor| hydraulic lift| Robotic hand|
-|06|NOTIFICATION|electromagnetic actuation| alarm ||beep|
+|06|NOTIFICATION|electromagnetic actuation| buzzer |alram | beep|
 |07|SCANNER|size or color| POS SCANER|CCD CAMERA| through phone|
 
