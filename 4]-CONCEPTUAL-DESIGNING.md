@@ -31,7 +31,7 @@
 |04| Detecting product | IR Sensors![](https://tse4.mm.bing.net/th?id=OIP.yoJh67NjIdJh1lgkZsNQPAHaGK&pid=Api&P=0&w=200&h=166) | proximity sensor ![](https://tse4.mm.bing.net/th?id=OIP.D73j99RG9ehviwfxJvxy8AHaHa&pid=Api&P=0&w=158&h=158)| Ultrasnic sensor ![](https://tse4.mm.bing.net/th?id=OIP.J8kF8DjgFh24UUKD8S69swHaHa&pid=Api&P=0&w=161&h=161)| photoelectric sensor ![](https://tse2.mm.bing.net/th?id=OIP.JkwKbYVgXTlIDbOln3PqUgHaHu&pid=Api&P=0&w=162&h=169)|
 |05| Placing product | Robot hand![](https://tse3.mm.bing.net/th?id=OIP.wfUqc6PvD6dOAqdBGWw34QHaE8&pid=Api&P=0&w=235&h=157) | Stepper motor![](https://tse1.mm.bing.net/th?id=OIP.f82jHvB6mTzR44iX8VNtfgHaHP&pid=Api&P=0&w=166&h=162) | Piston ![](https://tse1.mm.bing.net/th?id=OIP.wUBNmRxg8obmqkw05Mj3TAHaE7&pid=Api&P=0&w=254&h=169) | Hydraulic lifter lifter![](https://www.llmhandling.co.uk/wp-content/uploads/2020/01/jcb-hydraulic-lifter.jpg) |
 |06| LED notification| Colour LED ![](https://d114hh0cykhyb0.cloudfront.net/images/uploads/5mm-clear-tri-color-led0.jpg) |SMD LED ![](https://www.mengsled.com/wp-content/uploads/2016/12/110110149-17.jpg) | Graphene LED!![](https://tse4.mm.bing.net/th?id=OIP.yusM73g92aYG_s0X06NXegHaEx&pid=Api&P=0&w=244&h=157) | COB LED ![](https://tse4.mm.bing.net/th?id=OIP.gcxMmFSehT427tTDqCwr2QHaGV&pid=Api&P=0&w=199&h=170)|
-|07|indication after completion| buzzer![](https://tse3.mm.bing.net/th?id=OIP.-sINUAG3RJwqUKmCASRBZAHaHa&pid=Api&P=0&w=167&h=167)|Alaram![](https://tse2.mm.bing.net/th?id=OIP.mBVMPTjiqr-u3ApqjUfOIQHaHa&pid=Api&P=0&w=162&h=162)|speaker ![](https://audioengineusa.com/wp-content/uploads/2018/02/black1-1.jpg)|electric bell ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/DoorBell_001.jpg/1200px-DoorBell_001.jpg) |
+|07|indication after completion| buzzer![](https://tse3.mm.bing.net/th?id=OIP.-sINUAG3RJwqUKmCASRBZAHaHa&pid=Api&P=0&w=167&h=167)|Alaram![](https://tse2.mm.bing.net/th?id=OIP.mBVMPTjiqr-u3ApqjUfOIQHaHa&pid=Api&P=0&w=162&h=162)|electrical buzzer ![02](https://5.imimg.com/data5/QY/UI/RG/SELLER-42016099/electronic-buzzer-500x500.jpg)|electric bell ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/DoorBell_001.jpg/1200px-DoorBell_001.jpg) |
 |08|Scanners| ccd camera![](https://tse4.mm.bing.net/th?id=OIP.79G8eYNX76ce0hCS-GTg_AHaHa&pid=Api&P=0&w=167&h=167)| pos scanner![](https://tse4.mm.bing.net/th?id=OIP.IeimGoE4I9Ft8J0KeFkSxgEfDZ&pid=Api&P=0&w=220&h=167)|Mobile phone![](https://tse2.mm.bing.net/th?id=OIP.ADzD7bRfgVFOnIrXO0yDGAHaE8&pid=Api&P=0&w=250&h=166)|RFI scanner ![](https://4.imimg.com/data4/YC/UY/MY-3682499/rfid-scanner-500x500.jpg)
 
 
@@ -45,6 +45,6 @@
 |03|PRODUCT MOVEMENT| portable belt conveyor| powered roller conveyor| flat conveyor belt|
 |04|DETECTING PRODUCT|  proximity sensor |IR Sensor| ultrasonic sensor| photoelectric sensor|
 |05|PLACING PRODUCT| piston| stepper motor| hydraulic lift| Robotic hand|
-|06|NOTIFICATION|electromagnetic actuation| buzzer |alram | beep|
-|07|SCANNER|size or color| POS SCANER|CCD CAMERA| through phone|
+|06|NOTIFICATION|electromagnetic buzzer| piezoelectrical  buzzer | alram |electrical bell|
+|07|SCANNER|ccd camera| POS SCANER|CCD CAMERA| through phone|
 
