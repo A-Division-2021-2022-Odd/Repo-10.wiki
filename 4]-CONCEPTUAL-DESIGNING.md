@@ -41,7 +41,7 @@
 |SL.NO.|SUB-FUNCTIONS|CONCEPT 1|CONCEPT2|CONCEPT 3|CONCEPET 4|
 |------|-------------|---------|--------|---------|----------|
 |01|SCANNING|barcode| QR CODE |BARCODE|NFC tags|
-|02|DISPLAYING|vaccum fluorescent display| LED DISPLAY |monochrome |LCD Display|
+|02|DISPLAYING|vaccum fluorescent display| LCD DISPLAY |monochrome |LED Display|
 |03|PRODUCT MOVEMENT| portable belt conveyor| powered roller conveyor| flat conveyor belt|
 |04|DETECTING PRODUCT|  proximity sensor |IR Sensor| ultrasonic sensor| photoelectric sensor|
 |05|PLACING PRODUCT| piston| stepper motor| hydraulic lift| Robotic hand|
