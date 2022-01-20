@@ -16,18 +16,18 @@
 |SUBSYSTEMS 1|SUBSYSTEM 2|SUBSYSTEM 3|SUBSYSTEM 4|
 |------------|-----------|-----------|-----------|
 |SPACIAL INTERACTION||||
-|DATA||||
-|MATERIAL||||
+|DATA|||yes|
+|MATERIAL|yes|yes||
 
 |SUBSYSTEM 2|SUB SYSTEM 1|SUBSYSTEM 3|SUBSYSTEM 4|
 |-----------|------------|-----------|-----------|
 |SPACIAL INTERACTION||||
-|DATA||||
-|MATERIAL||||
+|DATA||yes||
+|MATERIAL|yes||yes|
 
 
 |SUBSYSTEM 3|SUBSYSTEM1|SUBSYSTEM  2|SUBSYSTEM 4|
 |-----------|----------|------------|-----------|
 |SPACIAL INTERACTION||||
-|DATA||||
+|DATA|yes|yes||
 |MATERIAL||||
