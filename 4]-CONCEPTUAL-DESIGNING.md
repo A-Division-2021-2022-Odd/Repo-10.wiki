@@ -42,7 +42,7 @@
 |------|-------------|---------|--------|---------|----------|
 |01|SCANNING|barcode| QR CODE |BARCODE|NFC tags|
 |02|DISPLAYING|vaccum fluorescent display| LCD DISPLAY |monochrome |LED Display|
-|03|PRODUCT MOVEMENT| portable belt conveyor| powered roller conveyor| flat conveyor belt|
+|03|PRODUCT MOVEMENT| portable belt conveyor| powered roller conveyor|ROLLER CONVEYOR BELT |flat conveyor belt|
 |04|DETECTING PRODUCT|  proximity sensor |IR Sensor| ultrasonic sensor| photoelectric sensor|
 |05|PLACING PRODUCT| piston| stepper motor| hydraulic lift| Robotic hand|
 |06|NOTIFICATION|electromagnetic buzzer| piezoelectrical  buzzer | alram |electrical bell|
