@@ -57,4 +57,4 @@
 ||SAFETY|0|less safer|
 
  ### FINALIZED CONCEPT 
-![FINAL DESIGN](https://github.com/A-Division-2021-2022-Odd/Repo-10/blob/main/WhatsApp%20Image%202022-01-18%20at%2010.52.15%20PM.jpeg)
+![FINAL DESIGN](https://github.com/A-Division-2021-2022-Odd/Repo-10/blob/main/WhatsApp%20Image%202022-01-23%20at%2011.37.20%20PM.jpeg)
