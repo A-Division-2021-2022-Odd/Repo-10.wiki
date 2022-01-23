@@ -35,10 +35,10 @@ Design a model that serves as a product sorting bot which sorts products based o
 ## IDENTIFYING CLIENT'S CONSTRAINTS
 |SL.NO.|CONSTRAINTS|
 |------|-----------|
-|01|The machine should be 6ft*6ft in size|
+|01|The machine should be 3ft*3ft in size|
 |02|The cost of the price should be 6000/-|
 |03|The machine should be ready in 3 months|
-|04|The machine should sort different size|
+|04|The machine should sort different books|
 |05|The machine should sort 3-4 books in 1 minute|
 ### Problem ### definition version 1.2:
 Design a model that serves as a product sorting bot which sorts products based on the subjects of the books which should have safety measure and the machine should be  semi-automatic . the model should be fixed in one place and should be user friendly. The machine should be 6ft*6ft in size and the cost of the machine should be 6000/-.The machine should be ready with in 3 months and the machine should sort different sizes. The product should sort at least 3-4 products in 1 minute.  
