@@ -4,8 +4,8 @@
 |1|machine should sort based on Subject of the books| shooting the products|
 |2|it should be able to operate by mobile too| control values to control operations|
 |3|machine should show how many books are sorted| The system consists of conveyor belt to carry products from one place to basket|
-|4|machine should notify after sorting the books|senses objects of box's by size|
-|5|machine should be user friendly|store's information's about the sizes of the box's|
+|4|machine should notify after sorting the books|senses objects of books by subject|
+|5|machine should be user friendly|store's information's about the subjects of the book's|
 |6|it should use barcode|analysing which product shoot in which box|
 |7|machine should detect the obstacles |notifying after completions|
 |8||it senses the type of product by using barcode |
