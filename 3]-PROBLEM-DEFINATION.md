@@ -8,7 +8,7 @@
 |03|should the machine be fixed or portable| The machine should be fixed| objective|
 |04|do you want to keep the machine safe?| yes, there should be safety measures| objective|
 |05|should the machine be automatic or manual?| The machine should be semi-automatic| objective|
-|06|what must be the size of the machine?| the machine should Be of size 6ft*6ft| constraint|
+|06|what must be the size of the machine?| the machine should Be of size 3ft*3ft| constraint|
 |07|what should be the budget of the machine| the cost of the machine is 6000/-| constraint|
 |08|within what date you want the machine to be ready?| the machine should be ready within 3 months |constraint|
 |09|what are the different subjects the machine should sort?|The machine should sort minimum 3 subject| constraint|
