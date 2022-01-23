@@ -9,4 +9,4 @@
 |7|pos scanner|1|1500 Rs|
 |8|container|3|50 Rs|5CM|
 |9|JUMPER WIRE|30|15 RS|
-|10|LED LIGHT|5-6|50 RS|
+|10|LED LIGHT|5-6|50 RS|3-4|
