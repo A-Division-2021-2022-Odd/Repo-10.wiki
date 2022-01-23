@@ -41,7 +41,7 @@ Design a model that serves as a product sorting bot which sorts products based o
 |04|The machine should sort different books|
 |05|The machine should sort 3-4 books in 1 minute|
 ### Problem ### definition version 1.2:
-Design a model that serves as a product sorting bot which sorts products based on the subjects of the books which should have safety measure and the machine should be  semi-automatic . the model should be fixed in one place and should be user friendly. The machine should be 6ft*6ft in size and the cost of the machine should be 6000/-.The machine should be ready with in 3 months and the machine should sort different sizes. The product should sort at least 3-4 products in 1 minute.  
+Design a model that serves as a product sorting bot which sorts products based on the subjects of the books which should have safety measure and the machine should be  semi-automatic . the model should be fixed in one place and should be user friendly. The machine should be 3ft*3ft in size and the cost of the machine should be 6000/-.The machine should be ready with in 3 months and the machine should sort different sizes. The product should sort at least 3-4 products in 1 minute.  
 ## IDENTIFYING CLIENT'S FUNCTIONS:
 |SL.NO|FUNCTION|
 |-----|--------|
