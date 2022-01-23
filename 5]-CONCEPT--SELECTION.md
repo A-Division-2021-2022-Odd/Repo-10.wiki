@@ -11,8 +11,8 @@
 ![Concept design 1.1](https://github.com/A-Division-2021-2022-Odd/Repo-10/blob/main/WhatsApp%20Image%202022-01-23%20at%2011.37.23%20PM.jpeg)
 
 ### CONCEPT DESIGN 2: 
-
-![Concept design 2](https://github.com/A-Division-2021-2022-Odd/Repo-10/blob/main/WhatsApp%20Image%202022-01-18%20at%2010.52.15%20PM.jpeg)
+ 
+![Concept design 2](https://github.com/A-Division-2021-2022-Odd/Repo-10/blob/main/WhatsApp%20Image%202022-01-23%20at%2011.37.20%20PM.jpeg)
 
 ### CONCEPT DESIGN3:
 
