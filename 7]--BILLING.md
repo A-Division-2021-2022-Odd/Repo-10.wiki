@@ -8,7 +8,7 @@
 |6|piezo buzzer|1|50 Rs|4V|
 |7|pos scanner|1|1500 Rs|
 |8|container|3|50 Rs|5CM|
-|9|JUMPER WIRE(female)|30|15 RS|
+|9|JUMPER WIRE(M-F)|30|15 RS|
 |10|LED LIGHT|5-6|50 RS|3-4v|
 |11|Glue Gun|1|289 Rs|40v|
 |12|Arduino mega|1|1600Rs| 2560|
@@ -19,5 +19,5 @@
 |17|Relay Module|1|86Rs|250V|
 |18|breadboard|1|95Rs||
 |19|USB cable|1|129Rs||
-|20|jumper wire(male)|30|15Rs||
+|20|jumper wire(M-M)|30|15Rs||
 |21|Ice sticks|4|||
