@@ -9,7 +9,7 @@
 
 
 
-##  2] Servo MOTOR
+##  2] SERVO MOTOR
 
 
 
