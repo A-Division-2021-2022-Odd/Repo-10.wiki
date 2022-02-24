@@ -9,7 +9,7 @@
 
 
 
-##  2] STEPPER MOTOR
+##  2] Servo MOTOR
 
 
 
