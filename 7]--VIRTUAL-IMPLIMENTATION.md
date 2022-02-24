@@ -1,4 +1,6 @@
-## LCD DISPLAY
+# 3D MODEL PARTS
+
+##  1] LCD DISPLAY 
 
 
 
@@ -7,7 +9,7 @@
 
 
 
-## STEPPER MOTOR
+##  2] STEPPER MOTOR
 
 
 
@@ -15,15 +17,20 @@
 
 
 
-## DC MOTOR
+##  3] DC MOTOR
 
 ![DC MOTOR](https://github.com/A-Division-2021-2022-Odd/Repo-10/blob/main/WhatsApp%20Image%202022-02-24%20at%2012.05.47%20AM.jpeg)
 
 
-## CONVEYOR BELT
+##  4] CONVEYOR BELT
 
 
 ![CONVEYOR BELT](https://github.com/A-Division-2021-2022-Odd/Repo-10/blob/main/WhatsApp%20Image%202022-02-24%20at%2012.05.47%20AM%20(1).jpeg)
+
+
+# FLOWCHART
+
+![FLOWCHART](https://github.com/A-Division-2021-2022-Odd/Repo-10/blob/main/WhatsApp%20Image%202022-02-24%20at%2012.05.48%20AM.jpeg)
 
 
 
