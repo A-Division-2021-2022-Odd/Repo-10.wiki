@@ -76,6 +76,8 @@
 |20|jumper wire(M-M)|30|15Rs||
 |21|Ice sticks|4|||
 |22|BOLTS AND NUTS|20|||
+|23|shaft|
+
 
 
 # FLOWCHART
