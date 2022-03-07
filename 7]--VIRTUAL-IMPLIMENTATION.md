@@ -75,8 +75,13 @@
 |19|USB cable|1|129Rs||
 |20|jumper wire(M-M)|30|15Rs||
 |21|Ice sticks|4|||
-|22|BOLTS AND NUTS|20|||
-|23|shaft|
+|22|BOLTS AND NUTS|20||20mm|
+|23|nylon rod|1||M5,7.5inch,25MM|
+|24|nylon rod|1||M5,7inch,25MM|
+|25|acrylic sheet|1||10mm ,1ft*1ft|
+|26|form sheet|1||5mm,2ft*2ft|
+|27|screw|4||M5,75MM|
+|28|Screw|8|M4,30MM|
 
 
 
